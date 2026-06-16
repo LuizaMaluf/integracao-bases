@@ -1,0 +1,240 @@
+{
+  "summary": "Best candidate: ['plano_orcamentario_descricao_5'] ↔ ['pf'] (score=0.6076)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_5"
+      ],
+      "table_b_columns": [
+        "pf"
+      ],
+      "score": 0.6076,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.736 >= 0.5",
+        "Substring relation detected: rate=0.92 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.06): 'plano_orcamentario_descricao_5' vs 'pf'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.6048,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.728 >= 0.5",
+        "Substring relation detected: rate=0.91 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.17): 'programa_governo' vs 'pf_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.6048,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.728 >= 0.5",
+        "Substring relation detected: rate=0.91 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.27): 'plano_orcamentario_descricao_3' vs 'pf_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "table_b_columns": [
+        "pf_evento_descricao"
+      ],
+      "score": 0.5786,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.65)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 3.5 vs 25.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_5"
+      ],
+      "table_b_columns": [
+        "pf_evento_descricao"
+      ],
+      "score": 0.5786,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.65)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 25.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "table_b_columns": [
+        "pf_acao_descricao"
+      ],
+      "score": 0.5734,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.64)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 3.5 vs 34.6"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_5"
+      ],
+      "table_b_columns": [
+        "pf_acao_descricao"
+      ],
+      "score": 0.5734,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.64)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 34.6"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "table_b_columns": [
+        "ug_favorecido_descricao"
+      ],
+      "score": 0.5613,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.60)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 3.5 vs 34.1"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_5"
+      ],
+      "table_b_columns": [
+        "ug_favorecido_descricao"
+      ],
+      "score": 0.5613,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.60)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 34.1"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "table_b_columns": [
+        "ug_emitente_descricao"
+      ],
+      "score": 0.5559,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.59)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 3.5 vs 23.7"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_ptres_mir_202605211521",
+    "columns_a": [
+      "plano_orcamentario_descricao_5"
+    ],
+    "table_b": "pf_tesouro_mir_202605211521",
+    "columns_b": [
+      "pf"
+    ],
+    "confidence": 0.6076,
+    "justification": "Content-promoted: content_score=0.736 >= 0.5 | Substring relation detected: rate=0.92 (possible Derived Key)"
+  }
+}

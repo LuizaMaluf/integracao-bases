@@ -1,0 +1,310 @@
+[
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "nc_tesouro_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "programa_governo",
+      "col_b": "programa_governo",
+      "confidence": 0.71
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__nc_tesouro_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "notas_de_credito_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "ne_ccor_ano_emissao",
+      "col_b": "tx_observacao_nota",
+      "confidence": 0.63
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__notas_de_credito_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "pf_ptres_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "natureza_despesa_descricao",
+      "col_b": "natureza_despesa_descricao",
+      "confidence": 0.7689
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__pf_ptres_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "pf_tesouro_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "emissao_mes",
+      "col_b": "emissao_mes",
+      "confidence": 0.6654
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__pf_tesouro_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "pf_transfere_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "ne_ccor_ano_emissao",
+      "col_b": "tx_minuta_programacao",
+      "confidence": 0.6244
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__pf_transfere_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "planos_acao_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "ne_ccor_ano_emissao",
+      "col_b": "aa_instrumento",
+      "confidence": 0.893
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__planos_acao_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "ne_ccor_ano_emissao",
+      "col_b": "tx_objetivo_programa",
+      "confidence": 0.63
+    },
+    "report_path": "output/reports/relatorio_empenhos_tesouro_ted_202605211520__programas_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "table_b": "notas_de_credito_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "favorecido_doc",
+      "col_b": "cd_ug_favorecida_nota",
+      "confidence": 0.6778
+    },
+    "report_path": "output/reports/relatorio_nc_tesouro_mir_202605211521__notas_de_credito_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "table_b": "pf_ptres_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "programa_governo",
+      "col_b": "programa_governo",
+      "confidence": 1.0
+    },
+    "report_path": "output/reports/relatorio_nc_tesouro_mir_202605211521__pf_ptres_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "table_b": "pf_tesouro_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "emissao_mes",
+      "col_b": "emissao_mes",
+      "confidence": 0.85
+    },
+    "report_path": "output/reports/relatorio_nc_tesouro_mir_202605211521__pf_tesouro_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "table_b": "pf_transfere_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "favorecido_doc",
+      "col_b": "ug_favorecida_programacao",
+      "confidence": 0.6641
+    },
+    "report_path": "output/reports/relatorio_nc_tesouro_mir_202605211521__pf_transfere_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "table_b": "planos_acao_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "emissao_ano",
+      "col_b": "aa_ano_plano_acao",
+      "confidence": 0.775
+    },
+    "report_path": "output/reports/relatorio_nc_tesouro_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "emissao_ano",
+      "col_b": "aa_ano_programa",
+      "confidence": 0.7846
+    },
+    "report_path": "output/reports/relatorio_nc_tesouro_mir_202605211521__programas_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "notas_de_credito_202605211521",
+    "table_b": "pf_ptres_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_nota",
+      "col_b": "plano_orcamentario_descricao_1",
+      "confidence": 0.6272
+    },
+    "report_path": "output/reports/relatorio_notas_de_credito_202605211521__pf_ptres_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "notas_de_credito_202605211521",
+    "table_b": "pf_tesouro_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "cd_ug_emitente_nota",
+      "col_b": "ug_emitente",
+      "confidence": 0.7567
+    },
+    "report_path": "output/reports/relatorio_notas_de_credito_202605211521__pf_tesouro_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "notas_de_credito_202605211521",
+    "table_b": "pf_transfere_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_plano_acao",
+      "col_b": "id_plano_acao",
+      "confidence": 0.9932
+    },
+    "report_path": "output/reports/relatorio_notas_de_credito_202605211521__pf_transfere_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "notas_de_credito_202605211521",
+    "table_b": "planos_acao_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_plano_acao",
+      "col_b": "id_plano_acao",
+      "confidence": 1.0
+    },
+    "report_path": "output/reports/relatorio_notas_de_credito_202605211521__planos_acao_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "notas_de_credito_202605211521",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_plano_acao",
+      "col_b": "in_autoriza_subdescentralizacao_outro",
+      "confidence": 0.6125
+    },
+    "report_path": "output/reports/relatorio_notas_de_credito_202605211521__programas_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_ptres_mir_202605211521",
+    "table_b": "pf_tesouro_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "plano_orcamentario_descricao_5",
+      "col_b": "pf",
+      "confidence": 0.6076
+    },
+    "report_path": "output/reports/relatorio_pf_ptres_mir_202605211521__pf_tesouro_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_ptres_mir_202605211521",
+    "table_b": "pf_transfere_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "programa_governo",
+      "col_b": "id_programacao",
+      "confidence": 0.6125
+    },
+    "report_path": "output/reports/relatorio_pf_ptres_mir_202605211521__pf_transfere_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_ptres_mir_202605211521",
+    "table_b": "planos_acao_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "programa_governo",
+      "col_b": "id_programa",
+      "confidence": 0.6125
+    },
+    "report_path": "output/reports/relatorio_pf_ptres_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_ptres_mir_202605211521",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "programa_governo",
+      "col_b": "id_programa",
+      "confidence": 0.6125
+    },
+    "report_path": "output/reports/relatorio_pf_ptres_mir_202605211521__programas_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_tesouro_mir_202605211521",
+    "table_b": "pf_transfere_mir_202605211521",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "ug_favorecido",
+      "col_b": "ug_favorecida_programacao",
+      "confidence": 0.7261
+    },
+    "report_path": "output/reports/relatorio_pf_tesouro_mir_202605211521__pf_transfere_mir_202605211521_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_tesouro_mir_202605211521",
+    "table_b": "planos_acao_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "pf_inscricao",
+      "col_b": "sq_instrumento",
+      "confidence": 0.658
+    },
+    "report_path": "output/reports/relatorio_pf_tesouro_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_tesouro_mir_202605211521",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "dt_ingest",
+      "col_b": "dt_ingest",
+      "confidence": 0.55
+    },
+    "report_path": "output/reports/relatorio_pf_tesouro_mir_202605211521__programas_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_transfere_mir_202605211521",
+    "table_b": "planos_acao_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_plano_acao",
+      "col_b": "id_plano_acao",
+      "confidence": 1.0
+    },
+    "report_path": "output/reports/relatorio_pf_transfere_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "pf_transfere_mir_202605211521",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_programacao",
+      "col_b": "id_programa",
+      "confidence": 0.6598
+    },
+    "report_path": "output/reports/relatorio_pf_transfere_mir_202605211521__programas_ted_202605211522_2026-06-10.html"
+  },
+  {
+    "table_a": "planos_acao_ted_202605211522",
+    "table_b": "programas_ted_202605211522",
+    "affinity": 1.0,
+    "integration_key": {
+      "col_a": "id_programa",
+      "col_b": "id_programa",
+      "confidence": 1.0
+    },
+    "report_path": "output/reports/relatorio_planos_acao_ted_202605211522__programas_ted_202605211522_2026-06-10.html"
+  }
+]

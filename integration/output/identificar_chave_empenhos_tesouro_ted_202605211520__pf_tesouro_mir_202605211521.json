@@ -1,0 +1,226 @@
+{
+  "summary": "Best candidate: ['emissao_mes'] ↔ ['emissao_mes'] (score=0.6654)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "emissao_mes"
+      ],
+      "table_b_columns": [
+        "emissao_mes"
+      ],
+      "score": 0.6654,
+      "match_rate": 0.38461538461538464,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'emissao_mes' ~ 'emissao_mes'"
+      ],
+      "evidence_against": [
+        "Low match rate: 38.5%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "doc_observacao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.24): 'ne_ccor_ano_emissao' vs 'doc_observacao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.6048,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.728 >= 0.5",
+        "Substring relation detected: rate=0.91 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.17): 'programa_governo' vs 'pf_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "pf"
+      ],
+      "score": 0.5992,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.712 >= 0.5",
+        "Substring relation detected: rate=0.89 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.00): 'ne_ccor_ano_emissao' vs 'pf'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_dia"
+      ],
+      "table_b_columns": [
+        "emissao_dia"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "High name similarity (1.00): 'emissao_dia' ~ 'emissao_dia'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "doc_observacao"
+      ],
+      "table_b_columns": [
+        "doc_observacao"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "High name similarity (1.00): 'doc_observacao' ~ 'doc_observacao'",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 154.4 vs 115.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "pf_inscricao"
+      ],
+      "score": 0.5264,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.504 >= 0.5",
+        "Substring relation detected: rate=0.63 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.21): 'programa_governo' vs 'pf_inscricao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "pf_evento"
+      ],
+      "score": 0.518,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "emissao_mes"
+      ],
+      "score": 0.5133,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 8.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "columns_a": [
+      "emissao_mes"
+    ],
+    "table_b": "pf_tesouro_mir_202605211521",
+    "columns_b": [
+      "emissao_mes"
+    ],
+    "confidence": 0.6654,
+    "justification": "High name similarity (1.00): 'emissao_mes' ~ 'emissao_mes'"
+  }
+}

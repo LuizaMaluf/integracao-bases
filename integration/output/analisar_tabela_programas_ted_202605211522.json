@@ -1,0 +1,469 @@
+{
+  "table_name": "data/raw/mir-simple-db/programas_ted_202605211522.csv",
+  "stem": "programas_ted_202605211522",
+  "row_count": 114,
+  "col_count": 25,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "id_programa",
+      "dtype_original": "str",
+      "unique_count": 114,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 3.9,
+      "top_5_values": {
+        "4490": 1,
+        "4212": 1,
+        "3650": 1,
+        "1695": 1,
+        "3078": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tx_codigo_programa",
+      "dtype_original": "str",
+      "unique_count": 114,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 14.0,
+      "top_5_values": {
+        "30882320250030": 1,
+        "30882320250019": 1,
+        "30882320250001": 1,
+        "30882320230022": 1,
+        "30882320240030": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "aa_ano_programa",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0439,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "2025": 33,
+        "2024": 31,
+        "2023": 27,
+        "2026": 15,
+        "2022": 8
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tx_situacao_programa",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 15.0,
+      "top_5_values": {
+        "DISPONIBILIZADO": 113,
+        "NAO_DISPONIBILIZADO": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_nome_programa",
+      "dtype_original": "str",
+      "unique_count": 107,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9386,
+      "avg_length": 95.3,
+      "top_5_values": {
+        "Programa de Ações Afirmativas do Instituto Rio Branco": 3,
+        "Programa Executivo de Competências para Liderança, fruto de parceria entre a Escola Nacional de Administração Pública - Enap e a Paul H. O´Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI)   ": 3,
+        "NGO'ITUKE NGAHA'A: Projeto CUIDAR/UFGD": 2,
+        "Capacitação de mulheres negras empreendedoras que visa geração de emprego e renda.": 2,
+        "Programa de Pós-Graduação em Sustentabilidade junto a Povos e Territórios Tradicionais (PPG-PCTs)": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "sigla_unidade_descentralizadora",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0088,
+      "avg_length": 3.0,
+      "top_5_values": {
+        "MIR": 114
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "unidade_descentralizadora",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0088,
+      "avg_length": 30.0,
+      "top_5_values": {
+        "Ministério da Igualdade Racial": 114
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "sigla_unidade_responsavel_acompanhamento",
+      "dtype_original": "str",
+      "unique_count": 4,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0351,
+      "avg_length": 6.2,
+      "top_5_values": {
+        "SEPAR": 44,
+        "SENAPIR-MIR": 31,
+        "SQPT": 28,
+        "MIR": 11
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "unidade_responsavel_acompanhamento",
+      "dtype_original": "str",
+      "unique_count": 4,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0351,
+      "avg_length": 78.8,
+      "top_5_values": {
+        "Secretaria de Políticas de Ações Afirmativas, Combate e Superação do Racismo": 44,
+        "Secretaria de Gestão do Sistema Nacional de Promoção da Igualdade Racial": 31,
+        "Secretaria de Polít. p/ Quilombolas, Povos e Comunidades Tradic de Mat. Africana, Povos de Terreiros e Ciganos": 28,
+        "Ministério da Igualdade Racial": 11
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_nome_institucional_programa",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9123,
+      "avg_length": 97.0,
+      "top_5_values": {
+        "Proteção à Vida, Fortalecimento da Família, Promoção e Defesa dos Direitos Humanos para Todos": 4,
+        " Programa Executivo de Competências para Liderança": 3,
+        "Proteção a Vida, Fortalecimento da Família, Promoção e Defesa dos Direitos Humanos para Todos.": 3,
+        "Projeto de Pesquisa e Desenvolvimento de Relatórios sobre Identificação e Delimitação de Terras de Quilombos no Estado do Rio de Janeiro: reconhecimento territorial em situações de conflitos": 2,
+        "Programa de Ações Afirmativas do Instituto Rio Branco": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_objetivo_programa",
+      "dtype_original": "str",
+      "unique_count": 108,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9474,
+      "avg_length": 387.2,
+      "top_5_values": {
+        "Fortalecimento das ações afirmativas de igualdade racial no Governo Federal por meio da capacitação desses altos executivos, preparando-os para assumir posições ainda mais estratégicas de liderança e espaços decisórios. A Enap e o Ministério da Igualdade Racial reconhecem a importância da participação ativa de pessoas negras na formulação de políticas e alocação de recursos públicos de forma a consolidar a democracia representativa. Trata-se de uma ação de desenvolvimento de curta duração, com carga horária de 40 horas/aula (quarenta), a ser realizada entre os dias 11 e 15 de março de 2024, no Campus da Universidade de Indiana em Bloomington, Indiana.": 3,
+        "Fomentar ações de prevenção ao uso de álcool e outras drogas aos indígenas e gestores locais da Reserva de Dourados/MS, em atendimento as diretrizes do Projeto CUIDAR": 2,
+        "Concessão de Bolsas no âmbito do do Programa de Ações Afirmativas do Instituto Rio Branco": 2,
+        "Realização de ações que promovam a formação e assistência de mulheres negras e mulheres quilombolas que vivem em situação de vulnerabilidade social e econômica residentes em diferentes regiões de Salvador (Ilha de Maré e bairros periféricos da cidade) que vivem em situação de vulnerabilidade social e econômica, por meio de cursos/oficinas que versam sobre, empoderamento feminino, bem viver e geração de emprego e renda.": 2,
+        "Bolsa de Mestrado    ": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_descricao_programa",
+      "dtype_original": "str",
+      "unique_count": 108,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9474,
+      "avg_length": 570.0,
+      "top_5_values": {
+        "Meta 1- Efetivação da inscrição dos 11 (onze) bolsistas do MIR no Programa Executivo de Competências para Liderança.\n\nProduto: Relação de pagamentos/bolsas concedidas": 3,
+        "O Projeto (PILOTO) CUIDAR do Ministério da Mulher, da Família e dos Direitos Humanos. Na UFGD recebe tradução do nome para as línguas tradicionais das nações que vivem na Reserva indígena de Dourados (terrena, guarani e caiuá), passando a chamar NGO'ITUKE NGAHA'A: Projeto CUIDAR/UFGD, e trabalhará a Promoção da Saúde, do cuidado e prevenção ao uso de álcool e outras drogas entre Povos e Comunidades Tradicionais de Dourados, através de ações  Interculturais e tecnológicas, ambientais, médicas e culturais, na Reserva Indígena Dourados/MS.": 2,
+        " O Programa de Ações Afirmativas foi criado em 2003 no âmbito do Instituto Rio Branco para promover a concessão de bolsas-prêmio em favor de estudantes negros (pretos e pardos) candidatos ao Concurso de Admissão à Carreira Diplomática (CACD)": 2,
+        "As ações propostas concretizam-se em dois eixos principais:\n1)\tGeração de emprego e renda: Os cursos/oficinas previstos focam no desenvolvimento de habilidades profissionais diversas, sobretudo do setor de serviços, tais como:  culinária baiana, nordestina e de boteco. É importante frisar que os cursos têm objetivos relacionados às comunidades das quais as cursistas estão envolvidas e, valorizando as características locais, culturais e identitárias que constroem os territórios, com foco na geração de emprego.\n2)\tFormação sobre autocuidado: Os cursos/oficinas previstos] focam no desenvolvimento de protagonismos femininos nos âmbitos do seu autocuidado mental e físico. Nesse contexto, deverão ser ofertados cursos relacionados à beleza e ao manuseio de elementos naturais para promover o bem-estar psicológico e físico; neste último, há a prática desportiva e de relaxamento com vistas a  auxiliar na descoberta e fomento da relação corpo-mente.": 2,
+        "Promover atividades formativas para Povos e Comunidades Tradicionais orientadas pelas perspectivas da sustentabilidade dos territórios, da bioculturalidade e da interculturalidade.": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "in_grupo_investimento_obra",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 5.0,
+      "top_5_values": {
+        "false": 113,
+        "true": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "in_grupo_investimento_servico",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "true": 112,
+        "false": 2
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "in_grupo_investimento_equipamento",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 4.8,
+      "top_5_values": {
+        "false": 96,
+        "true": 18
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "in_autoriza_subdescentralizacao_outro",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 1.0,
+      "top_5_values": {
+        "N": 73,
+        "S": 41
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "in_autoriza_realizacao_despesas",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 1.0,
+      "top_5_values": {
+        "S": 92,
+        "N": 22
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "in_autoriza_execucao_creditos_descentralizada",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 1.0,
+      "top_5_values": {
+        "S": 102,
+        "N": 12
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "in_beneficiario_especifico",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0175,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "true": 113,
+        "false": 1
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "dt_recebimento_plano_beneficiario_inicio",
+      "dtype_original": "str",
+      "unique_count": 94,
+      "null_rate": 0.0088,
+      "uniqueness_rate": 0.8319,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2024-04-02": 4,
+        "2023-10-23": 3,
+        "2023-08-30": 2,
+        "2023-08-31": 2,
+        "2026-03-18": 2
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "dt_recebimento_plano_beneficiario_fim",
+      "dtype_original": "str",
+      "unique_count": 96,
+      "null_rate": 0.0088,
+      "uniqueness_rate": 0.8496,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2023-09-30": 4,
+        "2025-09-30": 3,
+        "2025-11-28": 2,
+        "2024-04-23": 2,
+        "2025-10-31": 2
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "in_chamamento_publico",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0088,
+      "avg_length": 5.0,
+      "top_5_values": {
+        "false": 114
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "dt_recebimento_plano_chamamento_inicio",
+      "dtype_original": "str",
+      "unique_count": 0,
+      "null_rate": 1.0,
+      "uniqueness_rate": 0.0,
+      "avg_length": 0,
+      "top_5_values": {},
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "dt_recebimento_plano_chamamento_fim",
+      "dtype_original": "str",
+      "unique_count": 0,
+      "null_rate": 1.0,
+      "uniqueness_rate": 0.0,
+      "avg_length": 0,
+      "top_5_values": {},
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0088,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-19 21:38:34.762 -0300": 114
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "id_programa",
+      "dtype_original": "str",
+      "unique_count": 114,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 3.9,
+      "top_5_values": {
+        "4490": 1,
+        "4212": 1,
+        "3650": 1,
+        "1695": 1,
+        "3078": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tx_codigo_programa",
+      "dtype_original": "str",
+      "unique_count": 114,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 14.0,
+      "top_5_values": {
+        "30882320250030": 1,
+        "30882320250019": 1,
+        "30882320250001": 1,
+        "30882320230022": 1,
+        "30882320240030": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_objetivo_programa",
+      "dtype_original": "str",
+      "unique_count": 108,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9474,
+      "avg_length": 387.2,
+      "top_5_values": {
+        "Fortalecimento das ações afirmativas de igualdade racial no Governo Federal por meio da capacitação desses altos executivos, preparando-os para assumir posições ainda mais estratégicas de liderança e espaços decisórios. A Enap e o Ministério da Igualdade Racial reconhecem a importância da participação ativa de pessoas negras na formulação de políticas e alocação de recursos públicos de forma a consolidar a democracia representativa. Trata-se de uma ação de desenvolvimento de curta duração, com carga horária de 40 horas/aula (quarenta), a ser realizada entre os dias 11 e 15 de março de 2024, no Campus da Universidade de Indiana em Bloomington, Indiana.": 3,
+        "Fomentar ações de prevenção ao uso de álcool e outras drogas aos indígenas e gestores locais da Reserva de Dourados/MS, em atendimento as diretrizes do Projeto CUIDAR": 2,
+        "Concessão de Bolsas no âmbito do do Programa de Ações Afirmativas do Instituto Rio Branco": 2,
+        "Realização de ações que promovam a formação e assistência de mulheres negras e mulheres quilombolas que vivem em situação de vulnerabilidade social e econômica residentes em diferentes regiões de Salvador (Ilha de Maré e bairros periféricos da cidade) que vivem em situação de vulnerabilidade social e econômica, por meio de cursos/oficinas que versam sobre, empoderamento feminino, bem viver e geração de emprego e renda.": 2,
+        "Bolsa de Mestrado    ": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_descricao_programa",
+      "dtype_original": "str",
+      "unique_count": 108,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9474,
+      "avg_length": 570.0,
+      "top_5_values": {
+        "Meta 1- Efetivação da inscrição dos 11 (onze) bolsistas do MIR no Programa Executivo de Competências para Liderança.\n\nProduto: Relação de pagamentos/bolsas concedidas": 3,
+        "O Projeto (PILOTO) CUIDAR do Ministério da Mulher, da Família e dos Direitos Humanos. Na UFGD recebe tradução do nome para as línguas tradicionais das nações que vivem na Reserva indígena de Dourados (terrena, guarani e caiuá), passando a chamar NGO'ITUKE NGAHA'A: Projeto CUIDAR/UFGD, e trabalhará a Promoção da Saúde, do cuidado e prevenção ao uso de álcool e outras drogas entre Povos e Comunidades Tradicionais de Dourados, através de ações  Interculturais e tecnológicas, ambientais, médicas e culturais, na Reserva Indígena Dourados/MS.": 2,
+        " O Programa de Ações Afirmativas foi criado em 2003 no âmbito do Instituto Rio Branco para promover a concessão de bolsas-prêmio em favor de estudantes negros (pretos e pardos) candidatos ao Concurso de Admissão à Carreira Diplomática (CACD)": 2,
+        "As ações propostas concretizam-se em dois eixos principais:\n1)\tGeração de emprego e renda: Os cursos/oficinas previstos focam no desenvolvimento de habilidades profissionais diversas, sobretudo do setor de serviços, tais como:  culinária baiana, nordestina e de boteco. É importante frisar que os cursos têm objetivos relacionados às comunidades das quais as cursistas estão envolvidas e, valorizando as características locais, culturais e identitárias que constroem os territórios, com foco na geração de emprego.\n2)\tFormação sobre autocuidado: Os cursos/oficinas previstos] focam no desenvolvimento de protagonismos femininos nos âmbitos do seu autocuidado mental e físico. Nesse contexto, deverão ser ofertados cursos relacionados à beleza e ao manuseio de elementos naturais para promover o bem-estar psicológico e físico; neste último, há a prática desportiva e de relaxamento com vistas a  auxiliar na descoberta e fomento da relação corpo-mente.": 2,
+        "Promover atividades formativas para Povos e Comunidades Tradicionais orientadas pelas perspectivas da sustentabilidade dos territórios, da bioculturalidade e da interculturalidade.": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_nome_programa",
+      "dtype_original": "str",
+      "unique_count": 107,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9386,
+      "avg_length": 95.3,
+      "top_5_values": {
+        "Programa de Ações Afirmativas do Instituto Rio Branco": 3,
+        "Programa Executivo de Competências para Liderança, fruto de parceria entre a Escola Nacional de Administração Pública - Enap e a Paul H. O´Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI)   ": 3,
+        "NGO'ITUKE NGAHA'A: Projeto CUIDAR/UFGD": 2,
+        "Capacitação de mulheres negras empreendedoras que visa geração de emprego e renda.": 2,
+        "Programa de Pós-Graduação em Sustentabilidade junto a Povos e Territórios Tradicionais (PPG-PCTs)": 2
+      },
+      "domain_group": "programa",
+      "pattern": null
+    }
+  ]
+}

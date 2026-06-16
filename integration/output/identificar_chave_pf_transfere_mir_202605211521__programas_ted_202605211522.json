@@ -1,0 +1,237 @@
+{
+  "summary": "Best candidate: ['id_programacao'] ↔ ['id_programa'] (score=0.6598)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.6598,
+      "match_rate": 0.006042296072507553,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (0.88): 'id_programacao' ~ 'id_programa'",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.6%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "tx_codigo_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.4 vs 14.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "aa_ano_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "tx_situacao_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.4 vs 15.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "tx_nome_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.4 vs 95.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "tx_nome_institucional_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.4 vs 97.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "tx_objetivo_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.4 vs 387.2"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "tx_descricao_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.4 vs 570.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "in_autoriza_subdescentralizacao_outro"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "in_autoriza_realizacao_despesas"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_transfere_mir_202605211521",
+    "columns_a": [
+      "id_programacao"
+    ],
+    "table_b": "programas_ted_202605211522",
+    "columns_b": [
+      "id_programa"
+    ],
+    "confidence": 0.6598,
+    "justification": "High name similarity (0.88): 'id_programacao' ~ 'id_programa' | Both columns belong to domain group 'programa' | Both match domain pattern 'exercicio'"
+  }
+}

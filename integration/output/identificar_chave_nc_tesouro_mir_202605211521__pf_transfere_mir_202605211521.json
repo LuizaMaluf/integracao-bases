@@ -1,0 +1,242 @@
+{
+  "summary": "Best candidate: ['favorecido_doc'] ↔ ['ug_favorecida_programacao'] (score=0.6641)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "favorecido_doc"
+      ],
+      "table_b_columns": [
+        "ug_favorecida_programacao"
+      ],
+      "score": 0.6641,
+      "match_rate": 0.8888888888888888,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.56)",
+        "High match rate: 88.9% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "tx_minuta_programacao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.25): 'emissao_ano' vs 'tx_minuta_programacao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "tx_numero_programacao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.25): 'emissao_ano' vs 'tx_numero_programacao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dh_recebimento_programacao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.22): 'emissao_ano' vs 'dh_recebimento_programacao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.20): 'emissao_ano' vs 'dt_ingest'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "id_programacao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in programa_governo: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "tp_pf_tipo_programacao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in programa_governo: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "tx_minuta_programacao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in programa_governo: 71.9%",
+        "Avg value length differs: 4.0 vs 13.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "tx_numero_programacao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in programa_governo: 71.9%",
+        "Avg value length differs: 4.0 vs 12.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "tx_situacao_programacao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in programa_governo: 71.9%",
+        "Avg value length differs: 4.0 vs 7.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "columns_a": [
+      "favorecido_doc"
+    ],
+    "table_b": "pf_transfere_mir_202605211521",
+    "columns_b": [
+      "ug_favorecida_programacao"
+    ],
+    "confidence": 0.6641,
+    "justification": "Moderate name similarity (0.56) | High match rate: 88.9% of values in A found in B"
+  }
+}

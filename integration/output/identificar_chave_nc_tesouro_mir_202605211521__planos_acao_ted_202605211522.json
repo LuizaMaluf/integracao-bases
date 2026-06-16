@@ -1,0 +1,229 @@
+{
+  "summary": "Best candidate: ['emissao_ano'] ↔ ['aa_ano_plano_acao'] (score=0.775)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "aa_ano_plano_acao"
+      ],
+      "score": 0.775,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "High null rate in emissao_ano: 28.1%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "tx_justificativa_plano_acao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.23): 'programa_governo' vs 'tx_justificativa_plano_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_inicio_vigencia"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.28): 'emissao_ano' vs 'dt_inicio_vigencia'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_fim_vigencia"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.23): 'emissao_ano' vs 'dt_fim_vigencia'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.20): 'emissao_ano' vs 'dt_ingest'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in programa_governo: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_transferencia"
+      ],
+      "table_b_columns": [
+        "sq_instrumento"
+      ],
+      "score": 0.603,
+      "match_rate": 0.9545454545454546,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High match rate: 95.5% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.525,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.50)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in emissao_ano: 28.1%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "tx_situacao_plano_acao"
+      ],
+      "score": 0.4985,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in emissao_ano: 28.1%",
+        "Avg value length differs: 4.0 vs 8.8"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "columns_a": [
+      "emissao_ano"
+    ],
+    "table_b": "planos_acao_ted_202605211522",
+    "columns_b": [
+      "aa_ano_plano_acao"
+    ],
+    "confidence": 0.775,
+    "justification": "High match rate: 100.0% of values in A found in B | Both match domain pattern 'exercicio'"
+  }
+}

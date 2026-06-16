@@ -1,0 +1,441 @@
+{
+  "table_name": "data/raw/mir-simple-db/planos_acao_ted_202605211522.csv",
+  "stem": "planos_acao_ted_202605211522",
+  "row_count": 104,
+  "col_count": 21,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "id_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 3.9,
+      "top_5_values": {
+        "1496": 1,
+        "3032": 1,
+        "4700": 1,
+        "4489": 1,
+        "4035": 1
+      },
+      "domain_group": "acao",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "id_programa",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 3.9,
+      "top_5_values": {
+        "1387": 1,
+        "2862": 1,
+        "4361": 1,
+        "4135": 1,
+        "3650": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "sigla_unidade_descentralizada",
+      "dtype_original": "str",
+      "unique_count": 50,
+      "null_rate": 0.0192,
+      "uniqueness_rate": 0.4902,
+      "avg_length": 4.2,
+      "top_5_values": {
+        "UFRB": 8,
+        "CNPq": 7,
+        "FIOCRUZ": 7,
+        "UFF": 6,
+        "Enap": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "unidade_descentralizada",
+      "dtype_original": "str",
+      "unique_count": 51,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.4904,
+      "avg_length": 41.7,
+      "top_5_values": {
+        "Universidade Federal do Recôncavo da Bahia": 8,
+        "Conselho Nacional de Desenvolvimento Científico e Tecnológico": 7,
+        "Fundação Oswaldo Cruz": 7,
+        "Universidade Federal Fluminense": 6,
+        "Fundação Escola Nacional de Administração Pública": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "sigla_unidade_responsavel_execucao",
+      "dtype_original": "str",
+      "unique_count": 50,
+      "null_rate": 0.0192,
+      "uniqueness_rate": 0.4902,
+      "avg_length": 4.2,
+      "top_5_values": {
+        "UFRB": 8,
+        "CNPq": 7,
+        "FIOCRUZ": 7,
+        "UFF": 6,
+        "Enap": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "unidade_responsavel_execucao",
+      "dtype_original": "str",
+      "unique_count": 51,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.4904,
+      "avg_length": 41.7,
+      "top_5_values": {
+        "Universidade Federal do Recôncavo da Bahia": 8,
+        "Conselho Nacional de Desenvolvimento Científico e Tecnológico": 7,
+        "Fundação Oswaldo Cruz": 7,
+        "Universidade Federal Fluminense": 6,
+        "Fundação Escola Nacional de Administração Pública": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "vl_total_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 74,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.7115,
+      "avg_length": 9.3,
+      "top_5_values": {
+        "500000.00": 6,
+        "200000.00": 6,
+        "2000000.00": 5,
+        "300000.00": 5,
+        "0.00": 4
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "dt_inicio_vigencia",
+      "dtype_original": "str",
+      "unique_count": 78,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.75,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2024-08-01": 3,
+        "2025-03-01": 3,
+        "2025-08-07": 3,
+        "2024-01-24": 3,
+        "2026-04-01": 3
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "dt_fim_vigencia",
+      "dtype_original": "str",
+      "unique_count": 94,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9038,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2025-08-01": 3,
+        "2026-12-31": 3,
+        "2024-06-24": 3,
+        "2025-04-30": 2,
+        "2025-10-26": 2
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "tx_objeto_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 101,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9712,
+      "avg_length": 273.9,
+      "top_5_values": {
+        "O presente instrumento tem por objeto o custeio de 11 (onze) vagas do Programa Executivo de Competências para Liderança, fruto de parceria entre a Escola Nacional de Administração Pública - Enap e a Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI). O Ministério da Igualdade Racial (MIR) concederá, no âmbito da sua política de ações afirmativas, 11 (onze) bolsas no mencionado Programa, para altos executivos autoidentificados como pessoas negras do governo federal. ": 2,
+        "Fomentar ações de prevenção ao uso de álcool e outras drogas aos indígenas e gestores locais da Reserva de Dourados/MS, em atendimento as diretrizes do Projeto CUIDAR": 2,
+        "Promover atividades formativas para Povos e Comunidades Tradicionais orientadas pelas perspectivas da sustentabilidade dos territórios, da bioculturalidade e da interculturalidade.": 2,
+        "Promoção de iniciativas antirracistas, por meio do fomento a ações de pesquisa com foco na proposição e aperfeiçoamento de políticas públicas de promoção da igualdade racial.": 1,
+        "Formação para gestores públicos acerca dos direitos do Quilombolas, Povos e Comunidades Tradicionais de Matriz Africana e de Terreiro e Povos Ciganos. ": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "tx_justificativa_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 102,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9808,
+      "avg_length": 4977.3,
+      "top_5_values": {
+        "A Fundação Escola Nacional da Administração Pública – Enap é uma escola de governo do Poder Executivo Federal, vinculada ao Ministério da Gestão e da Inovação em Serviços Públicos - MGI. Conforme dispõe o art. 1o de seu Estatuto, aprovado na forma do Decreto n° 10.369, de 22 de maio de 2020, e tem por finalidade promover, elaborar e executar programas de capacitação de recursos humanos para a administração pública federal, com vistas ao desenvolvimento e à aplicação de tecnologias de gestão que aumentem a eficácia e a qualidade permanente dos\nserviços prestados pelo Estado aos cidadãos.\nConsiderando o escopo de suas funções, o Ministério da Igualdade Racial (MIR) e a Escola Nacional de Administração Pública (Enap) firmaram parceria, por meio da assinatura de protocolo\nde intenções n°3/2023, intitulada Formação de Iniciativas Antirracistas (FIAR): tecendo o caminho para a igualdade racial.\nA iniciativa contempla a realização de diversas iniciativas de curto, médio e longo prazos e tem como objetivos: a) acelerar a liderança de pessoas negras na administração pública; b) desenvolver capacidades de atuação de servidores no enfrentamento ao racismo na administração pública federal; c) inserir a transversalidade de raça nos programas de capacitação e formação de servidores; e, d) realizar pesquisas e produção de dados para fortalecer as agendas de combate às desigualdades de gênero e raça no Brasil.\nA Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI) é uma das mais conhecidas e renomadas no tema de assuntos públicos, ciência ambiental e política. A parceria entre a Enap e a Universidade de Indiana teve início em 2016, a partir de diálogo entre a Assessoria de Cooperação Internacional e o corpo docente da SPEA (à época School of Public and Environmental Affairs).\nA cooperação entre a Enap e a Universidade de Indiana assumiu várias frentes ao longo dos últimos anos. Por meio dessa parceria, foram promovidos diversos programas e projetos, especialmente em iniciativas de formação, pesquisa e capacitação da comunidade de estudantes de graduação, pós-graduação, servidores públicos, especialistas em políticas públicas no Brasil e nos Estados Unidos. No âmbito do Programa de Desenvolvimento de Lideranças de Altos Executivos, diversas oportunidades já foram oferecidas para o público em questão. Notadamente, destaca-se os chamados Ciclos Internacionais, em que parte da capacitação é oferecida in loco, em Bloomington, Indiana, por meio da oferta do Programa Executivo de Competências para Liderança.\nO Programa Executivo de Competências para Liderança não é um treinamento convencional encontrado livremente no mercado. Este ciclo de formação foi desenhado e customizado pela\nEscola Nacional de Administração Pública (Enap) para compor a “Etapa Internacional” de um programa maior voltado para os altos executivos. O Ciclo Internacional de Desenvolvimento de\nAltos Executivos da Administração Pública Federal é um programa intensivo de educação executiva formatado para prover aos participantes treinamento avançado e instrumental para o\ndesenvolvimento de competências para o exercício da liderança, explorando novas ideias e métodos para lidar com o contexto de transformações e atuar de forma inovadora e efetiva na\nimplementação e gestão de políticas públicas. Engloba temas especializados específicos, ministrados por profissionais de renome e abordados sob ângulos particulares compatíveis com\nseus objetivos.\nA escolha da Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI) para, em parceria com a Enap, desenvolver e executar o Programa Executivo de Competências para Liderança se deve, sobretudo, a sua reconhecida e ilibada reputação, notória e comprovada especialização na capacitação em temas de administração e gestão pública para altos executivos. A Universidade de Indiana é uma instituição de ensino de renomada reputação no mundo. A Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais, responsável pelo desenho e execução do curso, é uma unidade da Universidade de Indiana dedicada ao ensino de políticas públicas com destaque para a oferta de cursos de pós-graduação, mestrado e doutorado, nas áreas de políticas públicas, gestão ambiental e administração, além de se destacar na pesquisa internacional, que permita aos estudantes uma base abrangente de conhecimento que os instrumentaliza para as experiências práticas; o que têm atraído a atenção e reunido número significativo de pessoas de diversos países em busca de formação e aperfeiçoamento profissional. Ressalte-se que o programa de pós-graduação da SPEA em assuntos públicos foi classificado, reiteradamente, desde 2016, como o número 1 dos Estados Unidos pelo US News and World Report; bem como é líder mundial em gestão pública e ambiental, classificada com as mais altas notas entre as escolas de pós-graduação de política e gestão pública do mundo.\nO TED a ser firmado busca viabilizar a participação de 11 (onze) altos executivos autoidentificados como pessoas negras do governo federal, que foram selecionados para as bolsas ofertadas pelo MIR, no âmbito de sua política de ações afirmativas, para o Programa Executivo de Competências para Liderança.\nDada a dinâmica da realização do Programa e a expertise da Enap em processos similares, o MIR optou pela realização de descentralização de recurso à Enap, para que esta operacionalize os trâmites referentes ao pagamento da fatura internacional que será emitida pela Universidade de Indiana para efetivação da inscrição dos 11 (onze) participantes contemplados pelas bolsas do MIR.": 2,
+        "Diante do quadro alarmante  (e estatístico) do uso de álcool e demais  drogas entre os povos tradicionais (fruto de fatores diversos),  a UFGD – Universidade Federal da Grande Dourados, foi convidada pelo Ministério da Mulher,  Família e dos Direitos Humanos, através da pessoa da Professora Dra. Gicelma Chacarosqui (Pró-Reitora de Extensão em Exercício), via Ofício de nº 729/2022/ GAB. SNPIR/ MMFDH para atuar em parceria no Projeto CUIDAR, com o objetivo de  desenvolver as ações com povos e comunidades tradicionais do Município para a conscientização sobre os efeitos do uso de álcool e outras drogas.\nA Pró-reitoria de Extensão e Cultura da UFGD tem um histórico de projetos desenvolvidos em andamento nas comunidades indígenas de Dourados, conforme listados abaixo:\n- Projeto Ânimo: Do Ñande Retea'e ações estruturantes em engenharia e biológicas (ODS 1, 10, 11, 12, 13, 15,16 e 17);\n- Roça Pedagógica: O regate da Flora Medicinal Tradicional com ênfase na soberania alimentar na Aldeia Jaguapiru (ODS 2);\n- Projeto Guateka: fortalecendo e aprendendo com o coletivo de mulheres indígenas Arandu Kunha da Reserva Indígena de Dourados (ODS 2,3,5 e 12);\n- biotecnologia para Todos IX: A Educação e os desafios da comunicação científica para todos em períodos de pandemia (ODS 4);\n- Transformando a realidade a partir dos saberes tradicionais indígenas (ODS 2, 11 e 12);\n- Aproximando a Universidade e Escola, teoria e prática: Oficinas de História e Cultura Indígena nos Campos de Estágio (ODS 4);\n- Rastreamento da doença renal crônica (DRC) associado a estratégias de educação e conscientização na população da Reserva Indígena de Dourados e nas bases de Estudos da UFGD (ODS 3)\n- Da Intracultura à Sobreculturalidade: A luz do observado nos grafismos para o fortalecimento identitário das aldeias (ODS 3,4,5,10,16 e 17);\n- Liga da Saúde Coletiva – Hospital da Missão (ODS 3);\n- Ações Extensionistas na Bases de Estudos da UFGD e Comunidades Indígenas de Dourados – Atendendo Comunidades Vulneráveis (ODS 4);\n- Corredor Científico, Cultural e Tecnológico do MS – (ODS 4);\n- LAIND – Laboratórios de Interculturalidade e Inclusão Digital – Jaguapiru (ODS 4 e 11).\nA FCS (Faculdade de Ciências da Saúde) da UFGD possui, além de Projetos de Extensão, projetos de pesquisa ligados às questões dos povos tradicionais (tanto curso de medicina, quanto o curso de nutrição possuem profissionais que atuam na área) e também Estágio Rural Indígena que atua especificamente na área da Saúde Rural Indígena.\nA Universidade Federal da Grande Dourados é a Universidade sediada no município de Dourados, mesmo município da Reserva Dourados. A UFGD além de possuir uma Faculdade de Assuntos Indígenas, e diversos projetos de Extensão e Pesquisas que tratam desta temática, possui quase 600 alunos indígenas matriculados em seus cursos de graduação e pós-graduação.\nNesse sentido, diante da capacidade técnica, e experiência da UFGD em atuar com povos indígenas o projeto em referência, Projeto CUIDAR, ganha dentro da Universidade o nome de  NGO'ITUKE NGAHA'A/ UFGD tem por finalidade atuar especificamente no eixo da prevenção, apesar dos demais eixos enunciados pelo Projeto CUIDAR.": 2,
+        "A Secretaria de Gestão do Sistema Nacional de Promoção da Igualdade Racial tem as seguintes atribuições:\nArt. 16.  À Secretaria de Gestão do Sistema Nacional de Promoção da Igualdade Racial compete:\nI - planejar, formular, coordenar, monitorar e avaliar a promoção das políticas no âmbito do - Sinapir;\nII - implementar, coordenar, avaliar e fortalecer o Sinapir, mediante estímulo e apoio a órgãos estaduais, municipais e do Distrito Federal na formulação e execução integrada de políticas de promoção da igualdade racial e étnica;\nIII - articular e monitorar a criação e manutenção de bancos de dados dos órgãos da administração pública federal, direta e indireta, com indicadores econômicos e sociais que contemplem os quesitos cor, raça e etnia, conforme critérios do Instituto Brasileiro de Geografia e Estatística - IBGE;\nIV - realizar e apoiar a elaboração de estudos e diagnósticos sobre as desigualdades raciais e étnicas, bem como de suas interseccionalidades;\nV - promover os instrumentos de acompanhamento, monitoramento e avaliação de políticas de promoção da igualdade racial e étnica, bem como de suas interseccionalidades;\nVI - promover soluções relacionadas à ciência de dados à área de tecnologia de informação para a promoção da igualdade racial e étnica;\nVII - definir diretrizes para a disponibilização de dados de planos, políticas, programas, projetos, serviços e ações da Secretaria, com vistas à elaboração de estudos e pesquisas; e\nVIII - realizar outras atividades determinadas pelo Ministro de Estado.\n\n\nEssas funções são realizadas por meio das Diretorias de Articulação Interfederativa, da Diretoria de Avaliação, monitoramento e gestão da Informação e da Diretoria de Políticas para Povos e comunidades de Matriz Africana e de Terreiro da Secretaria de Políticas para Quilombolas, Povos e comunidades de Matriz Africana e de Terreiro e Ciganos. Para o bom desenvolvimento dessas funções, é importante buscar parcerias e interlocutores privilegiados, com experiência e acúmulo suficientes para apoiar as atividades chave para o aperfeiçoamento e expansão da política de igualdade racial no Brasil.\n\nA Universidade de Brasília, além de histórico de desenvolvimento de capacidade técnica e quadro profissional qualificado, ainda tem uma trajetória de destaque no tocante à promoção da igualdade racial, sendo a primeira universidade federal a implementar sistema de cota racial para ingresso na graduação. Atualmente, este sistema completa 20 anos de implementação, sendo responsável pela mudança tanto do quadro discente como de conteúdo ministrado na pesquisa, no ensino e na extensão.\nRecentemente, a UNB aprovou Resolução que institui cotas para negros, quilombolas e indígenas em todos os cursos de pós-graduação, medida antecedida por adoção de ações afirmativas em 16 cursos da UnB, dentre eles pós-graduação em Direitos Humanos, Educação, Sociologia, Direito, Antropologia e outros.\n\nA UNB também conta com diversas iniciativas nacionalmente reconhecidas de aprofundamento do debate, estudos e análises sobre a questão racial, incluindo a formação de quadro docente e discente sobre estas temáticas. Destacam-se:\n\nI)\tGEPPERG – Grupo de Estudos e Pesquisas em Políticas Públicas, História, Educação das Relações Raciais e Gênero, da Faculdade de Educação, Universidade de Brasília.\nII)\tNEAB: Núcleo de Estudos Afro-Brasileiros, do Ceam - Centro de Estudos Avançados Multidisciplinares, Universidade de Brasília;  \nIII)\tMaré: Grupo de estudos sobre Cultura Jurídica e o Atlântico Negro, da Faculdade de Direito, Universidade de Brasília. \nIV)\tCEDD - Centro de Estudos sobre Desigualdade e Discriminação e LabDiv Laboratório de Informação, Tecnologia e Diversidade.  \nV)\tCoquen - Coordenação da Questão Negra da Secretaria de Direitos Humanos da UnB\n\n\n\nPor esta razão, a UNB tem todas as condições de apoiar o MIR no desenvolvimento da estratégia de implementação do projeto Redes antirracistas de pesquisa e extensão – REDES, aportando a experiência e capacidade do seu corpo docente, em articulação com os discentes, no desenvolvimento de programas de fortalecimento da pesquisa e extensão sobre políticas públicas de igualdade racial na UNB e na organização de fomento a estas atividades em outras instituições de pesquisa.\n\nArticulação dos projetos a serem selecionados com municípios integrantes do SINAPIR e com outras instâncias subnacionais relativas à promoção da igualdade rac (conselhos, delegacias especializadas, núcleos de educação das relações étnico raciais, etc) serão os pontos fortes desta iniciativa entre o MIR e a UnB.\nEste TED terá três eixos centrais: 1) Observatório de Políticas de Promoção da Igualdade Racial (OPPIR); 2) Fomento à Pesquisa e extensão em políticas públicas de igualdade racial em Núcleos de Estudos Afro-Brasileiros (NEABs) e grupos correlatos (PRO-NEABs) e 3) Fomento e estratégias de combate ao racismo e Racismo Estrutural, Institucional e Religioso em Núcleos de Práticas Júrídicas (PRO-NPJ).\nEIXO 1 - O primeiro eixo,  o Observatório de Políticas de Promoção da Igualdade Racial (OPPIR) terá dois campos de atuação: (a) como uma espécie de guarda-chuva, abarcará e  acompanhará as atividades dos outros dois eixos, o PRO-NEABs e o PRO-NPJ, estabelecendo uma organicidade entre as atividades desenvolvidas na UnB; (b) Internamente e externamente à UnB, o OPPIR desenvolverá atividades de pesquisa a fim de  monitorar, avaliar as políticas de promoção da igualdade racial, assim como buscará  incentivar e estimular a adoção de tais políticas por parte dos outros órgãos do governo federal, estados, municípios, iniciativa privada e sociedade civil. Serão desenhadas pesquisas e ações de incentivos que contemplarão os temas prioritários citados na seção acima. \nEIXO 2 - O segundo eixo, Fomento à pesquisa e extensão em políticas públicas de igualdade racial em Núcleos de Estudos Afro-Brasileiros (NEABs) e grupos correlatos (PRO-NEABs), atuará no fortalecimento da parceria MIR e o Consórcio Nacional de Neabs, Neabi (Núcleo de Estudos Afro-Brasileiros e Indígenas, e grupos correlatos vinculado à Associação Brasileira de Pesquisadores/as Negros/as.\nA Abpn se organiza, há cerca de 23 anos, em diferentes áreas que atuam de forma interdisciplinar, multidisciplinar e transdisciplinar. São treze Áreas (1) com cerca de 200 (duzentos) Neabs, Neabis e Grupos Correlatos (no qual o Geppherg e o Neab UnB, se inserem), concentrados no Consórcio Nacional de Neabis e Grupos Correlatos – o Conneabis.  Espaços que atuam prioritariamente na proposição e implementação de políticas de ações afirmativas, em todo o sistema de ensino brasileiro e junto aos governos federal, estadual, municipal e Distrito Federal; não se restringem às universidades federais (69) e estaduais, atuam junto a Institutos da Rede Federal de Educação Profissional, Científica e Tecnológica e acolhe algumas escolas secundárias, da Educação Básica. \n\nO Eixo II, se propõe a i) articular ações junto ao Conneabs no sentido de diagnosticar, avaliar, selecionar e fortalecer  políticas de ações afirmativas em curso em todas as regiões brasileiras; II) Apoiar e fortalecer as áreas que estejam alinhadas aos Eixos estabelecidos neste TED, por exemplo, a Área de Políticas de Ações Afirmativas e o Laboratório Agimcra da Abpn, que já atuam no sentido de realizar estudos e pesquisas no campo das públicas; III) Promover a aproximação entre o MIR, pesquisadores/as de Universidades, com reconhecida produção sobre políticas de ações afirmativas, e a Epaa - Escola de Políticas de Ações Afirmativas, da Abpn; bem como Secretarias, Núcleos e Coordenações de Promoção da Igualdade Racial espalhadas pelas cinco regiões brasileiras, com vistas a cumprir os objetivos do Sinapir, dentre eles realizar a formação de formadores/as (professores/as) numa perspectiva antirracista e interseccional; IV) Dar ampla divulgação aos trabalhos que vêm sendo realizados por meio de publicações. Pretende também, V) Identificar em meio à sociedade civil organizada, grupos e coletivos negros e de mulheres negras, que têm fomentado contribuições de destaque na promoção da igualdade racial e para a formulação e implementação de políticas antirracistas .  \nEIXO 3 - O terceiro eixo refere-se ao Fomento e estratégias de combate ao racismo e racismo religioso em Núcleos de Prática Jurídica (PRO-NPJ). Este eixo prevê o desenvolvimento, acompanhamento e assessoria técnicas a iniciativas antirracistas e antidiscriminatórias junto a Núcleos de Práticas Jurídicas (NPJ) vinculados a cursos de direito e apoio ao NPJ/FD.\n\n": 1,
+        "A SIN/UFG é uma unidade administrativa superior da UFG que atua no desenvolvimento, fortalecimento e concretização de políticas e ações de reconhecimento da diferença e da diversidade, de inclusão de segmentos societários historicamente discriminados e de promoção da igualdade de oportunidades e de tratamento. A SIN/UFG tem o objetivo de assegurar a inclusão que compreende as dimensões de ingresso e permanência - na educação superior de pessoas com deficiência, surdas, negras, indígenas, quilombolas, de comunidades tradicionais, povos do campo, mulheres, mães e pessoas que gestam, LGBTQIA+, migrantes, refugiadas e pertencentes a outros grupos e segmentos socialmente discriminados. A inclusão que se pretende deve acontecer no âmbito acadêmico, pedagógico e institucional da comunidade UFG.\n\nEm consonância com os princípios que possibilitam as políticas de promoção da igualdade racial do Ministério da Igualdade Racial (MIR) e de sua Secretaria de Políticas para Quilombolas, Povos e Comunidades Tradicionais de Matriz Africana, Povos de Terreiros e Ciganos (SQPT), a UFG se dispõe a somar esforços para promover avanços nas políticas de inclusão, antirracistas e antidiscriminatórias. O que se dá no âmbito deste projeto, abrigado na SIN/UFG, por meio da realização de três cursos de formação continuada de gestores/as e servidores/as públicos/as com enfoque nos direitos e políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos. A Escola Nacional de Administração Pública (ENAP) reforça uma aliança na promoção de formação continuada de gestores/as e servidores/as públicos/as ao disponibilizar em seu catálogo de cursos síncronos remotos, os três cursos avançados em “Direitos e Políticas Públicas para Quilombolas”; em “Direitos e Políticas Públicas para Povos de Terreiro e Comunidades Tradicionais de Matriz Africana”; e em “Direitos e Políticas Públicas para Povos Ciganos”. \nA presente proposta se alinha ao propósito de colaborar com um avanço na luta antirracista e antidiscriminatória a sujeitos pertencentes a segmentos societários historicamente discriminados, tais quais aqueles pertencentes a comunidades quilombolas, de povos de terreiro e comunidades tradicionais de matriz africana e povos ciganos. Fundamental é reconhecer a diversidade cultural e étnico-racial que caracteriza a sociedade brasileira, sendo fundamental também o engajamento em uma luta antirracista e em defesa e proteção dos direitos humanos para todas as pessoas. \nA formação continuada de gestores/as e servidores/as públicos/as, com um enfoque nos direitos e nas políticas públicas para quilombolas, povos e comunidades tradicionais de matriz africana e, de terreiro e povos ciganos, representa um avanço significativo nas políticas de promoção da igualdade racial e no combate ao racismo. Isto porque a formação continuada desses agentes públicos tem o potencial de promover o reconhecimento da diferença, a valorização da diversidade e a promoção da equidade.\nAssim entendido, esta proposta tem o objetivo de elaborar três cursos avançados síncronos, na modalidade remota, para assegurar a formação continuada de gestores/as e servidores/as públicos/as, sendo que esses cursos devem estar relacionados aos direitos e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos. Um segundo objetivo a ser alcançado é realizar a formação de três turmas, sendo cada uma com 25 a 30 gestores/as e servidores/as públicos/as, em cursos de 20 horas. \nEsses três cursos avançados síncronos, no modo remoto, devem se   seguir os parâmetros dos cursos síncronos remotos da Escola Nacional de Administração Pública (ENAP) para disponibilização no Catálogo de cursos da Escola, que tem o objetivo de suprir lacunas de competências transversais e de liderança em servidoras e servidores federais, estaduais e municipais. \nO objetivo desta proposta é a formação continuada de gestores/as e servidores/as públicos/as, com um enfoque nos direitos e nas políticas públicas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos, representa um avanço significativo nas políticas de promoção da igualdade racial e no combate ao racismo. Isto porque a formação continuada desses agentes públicos tem o potencial de promover o reconhecimento da diferença, a valorização da diversidade e a promoção da equidade.\nAssim entendido, esta proposta tem o objetivo de elaborar três cursos avançados síncronos, na modalidade remota, para assegurar a formação continuada de gestores/as e servidores/as públicos/as, sendo que esses cursos devem estar relacionados aos direitos e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiros e povos ciganos.  São 3 cursos síncronos (um para cada público da SQPT/MIR) ofertado para aproximadamente 25 a 30 pessoas de forma síncrona na modalidade EAD. Posteriormente, os cursos comporão o catálogo da ENAP, de modo que ficarão à disposição para novas ofertas. \nO público-alvo diretamente atendido por este projeto: (a) Entre 75 e 90 gestores/as e servidores/as públicos/as recebendo formação relacionada aos direitos constitucionais e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana, e de terreiro e povos ciganos; (b) Entre 10 e 20 agentes formadores e professores universitários que se beneficiam no aprimoramento de seus conhecimentos pela troca de saberes instituídas na formação dos cursistas.\nO público alvo indiretamente atendido por este projeto: (a) Considerando o acordado com a Escola Nacional de Administração Pública (ENAP) de que haverá a oferta no catálogo da Escola, de Curso EAD, o público atendido pode chegar a centenas de gestores/as e servidores/as públicos/as que acessarão os cursos em futuras ofertas abertas pela ENAP (c) Toda a sociedade que avança na constituição de relações mais antirracistas, cidadãs e democráticas.\nFundamental é avançar em um melhor entendimento do serviço público, por meio de seus servidores públicos, como responsável por uma urgente transformação societária que sinalize para a emergência do respeito aos princípios do direito constitucional (a soberania, a cidadania; a dignidade da pessoa humana; os valores sociais do trabalho e da livre iniciativa; o pluralismo político.) que se inspiram nos fundamentos dos direitos humanos (como o direito à vida e à liberdade, à liberdade de opinião e de expressão, o direito ao trabalho e à educação).\nRessalte-se que para que os direitos humanos se efetivem seus princípios devem estar garantidas (quais sejam: a universalidade e inalienabilidade; a indivisibilidade; a interdependência e inter-relação; a igualdade e não discriminação; a participação e inclusão; e a responsabilização e Estado de Direito) a todos os seres humanos, indistintamente. \nA estrutura dos três cursos se apresenta da seguinte forma:\nDireitos e Políticas Públicas para Quilombolas\t20 h 4unidades\t25 a 30 (vagas)\nDireitos e Políticas Públicas para Povos e Comunidades Tradicionais de Matriz Africana e de Terreiro\t20 h\t4unidades\t25 a 30 (vagas)\nDireitos e Políticas Públicas para Povos Ciganos\t20 h 4unidades\t25 a 30 (vagas)\nImportante informar que a elaboração e execução desses planos de ensino de cada um desses cursos são guiadas pelo forte compromisso com a criticidade, horizontalidade de saberes, representatividade, pluridiversidade e responsabilidade.\n\nAções necessárias para atingir a meta 1: Elaborar três cursos síncronos, na modalidade remota, para assegurar a formação continuada de gestores/as e servidores/as públicos/as. O enfoque desses cursos está relacionado aos direitos constitucionais e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos.\n\tRecrutar três docentes qualificados para a elaboração dos ementários, planos de curso, levantamento e seleção bibliográfica, planejamento de execução didática, planejamento de cronograma de realização dos cursos;\n\tInstituir um coordenador geral do projeto; recrutar um profissional para realizar a coordenação físico/financeira do projeto; recrutar um profissional para a coordenação administrativa e secretaria do projeto; recrutar um profissional da comunicação social para a execução do produto final que são os cursos assíncronos, a distância e autoinstrucionais; recrutar um profissional para a elaboração da revista do projeto de formação em “Direitos e Políticas Públicas para Povos e Comunidades”; recrutar 6 professores tutores das comunidades.  \n\tRealizar três oficinas para geração de conteúdo empírico/didático;\n\nAções necessárias para atingir a META 2: realizar formação de três turmas, cada uma com 25 a 30 gestores/as e servidores/as, totalizando 75 a 90 cursistas formados.\nExecutas os três planos de ensino dos cursos avançados, à distância, em  “Direitos e Políticas Públicas para Quilombolas”; em “Direitos e Políticas Públicas para Povos de Terreiro e Comunidades Tradicionais de Matriz Africana”; e em “Direitos e Políticas Públicas para Povos Ciganos”.\n Elaborar uma revista do projeto de formação em “Direitos e Políticas Públicas para Povos e Comunidades;\n\nA educação, especialmente a educação continuada via formação crítica e horizontalizada, é uma importante aliada no atendimento a essas necessidades e demandas. Assim sendo, este projeto de formação continuada de gestores/as e servidores/as públicos/as em cursos com enfoque nos direitos constitucionais e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos descortina um horizonte de possibilidades de aprimoramento de boas práticas no serviço público, que passa a contar com alargamento de saberes, criticidade nas percepção das relações e interações sociais, conscientização dos cruéis processos de hierarquização social, e, responsabilização por realizar a parte que lhe cabe na materialização da justiça social.": 1,
+        "O Projeto Luiza Bairros, Lentes e voz: valorização e difusão de patrimônios negros integra o rol de ações que visam o direito à memória e valorização dos patrimônios culturais negros, com destaque para a instalação da Exposição Luiza Bairros, Lentes e Voz em Brasília/Distrito Federal. A exposição destaca a atuação de Luiza Bairros no Movimento Negro, na formulação e construção de políticas públicas inclusivas, ofertando um panorama do refinado pensamento dela e suas ações em diferentes campos. A exposição Luiza Bairros: Lentes e Voz é um tributo à vida e obra dessa importante mulher negra, militante, feminista, intelectual e estadista da história brasileira e um convite para conhecer a trajetória de Luiza Bairros e refletir sobre a importância da luta por igualdade racial no Brasil.": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "in_forma_execucao_direta",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0192,
+      "avg_length": 4.6,
+      "top_5_values": {
+        "false": 62,
+        "true": 42
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "in_forma_execucao_particulares",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0192,
+      "avg_length": 4.7,
+      "top_5_values": {
+        "false": 77,
+        "true": 27
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "in_forma_execucao_descentralizada",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0192,
+      "avg_length": 4.1,
+      "top_5_values": {
+        "true": 89,
+        "false": 15
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_situacao_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0481,
+      "avg_length": 8.8,
+      "top_5_values": {
+        "APROVADO": 88,
+        "EM_ELABORACAO": 7,
+        "ENVIADO_ANALISE": 5,
+        "REJEITADO": 2,
+        "ANALISE_APROVADA": 2
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "aa_ano_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0481,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "2025": 35,
+        "2023": 27,
+        "2024": 26,
+        "2026": 8,
+        "2022": 8
+      },
+      "domain_group": "acao",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "vl_beneficiario_especifico",
+      "dtype_original": "str",
+      "unique_count": 74,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.7115,
+      "avg_length": 9.3,
+      "top_5_values": {
+        "500000.00": 6,
+        "200000.00": 6,
+        "2000000.00": 5,
+        "300000.00": 5,
+        "0.00": 4
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "vl_chamamento_publico",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0096,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "0.00": 104
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "sq_instrumento",
+      "dtype_original": "str",
+      "unique_count": 90,
+      "null_rate": 0.1346,
+      "uniqueness_rate": 1.0,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "950552": 1,
+        "966900": 1,
+        "983955": 1,
+        "978261": 1,
+        "974892": 1
+      },
+      "domain_group": "instrumento",
+      "pattern": null
+    },
+    {
+      "name": "aa_instrumento",
+      "dtype_original": "str",
+      "unique_count": 4,
+      "null_rate": 0.1346,
+      "uniqueness_rate": 0.0444,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "2024": 30,
+        "2025": 29,
+        "2023": 25,
+        "2022": 6
+      },
+      "domain_group": "instrumento",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-21 11:05:27.980 -0300": 1,
+        "2026-04-21 11:05:31.964 -0300": 1,
+        "2026-04-21 11:05:34.947 -0300": 1,
+        "2026-04-21 11:05:40.859 -0300": 1,
+        "2026-04-21 11:05:26.013 -0300": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "id_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 3.9,
+      "top_5_values": {
+        "1496": 1,
+        "3032": 1,
+        "4700": 1,
+        "4489": 1,
+        "4035": 1
+      },
+      "domain_group": "acao",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "id_programa",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 3.9,
+      "top_5_values": {
+        "1387": 1,
+        "2862": 1,
+        "4361": 1,
+        "4135": 1,
+        "3650": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 104,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-21 11:05:27.980 -0300": 1,
+        "2026-04-21 11:05:31.964 -0300": 1,
+        "2026-04-21 11:05:34.947 -0300": 1,
+        "2026-04-21 11:05:40.859 -0300": 1,
+        "2026-04-21 11:05:26.013 -0300": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_justificativa_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 102,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9808,
+      "avg_length": 4977.3,
+      "top_5_values": {
+        "A Fundação Escola Nacional da Administração Pública – Enap é uma escola de governo do Poder Executivo Federal, vinculada ao Ministério da Gestão e da Inovação em Serviços Públicos - MGI. Conforme dispõe o art. 1o de seu Estatuto, aprovado na forma do Decreto n° 10.369, de 22 de maio de 2020, e tem por finalidade promover, elaborar e executar programas de capacitação de recursos humanos para a administração pública federal, com vistas ao desenvolvimento e à aplicação de tecnologias de gestão que aumentem a eficácia e a qualidade permanente dos\nserviços prestados pelo Estado aos cidadãos.\nConsiderando o escopo de suas funções, o Ministério da Igualdade Racial (MIR) e a Escola Nacional de Administração Pública (Enap) firmaram parceria, por meio da assinatura de protocolo\nde intenções n°3/2023, intitulada Formação de Iniciativas Antirracistas (FIAR): tecendo o caminho para a igualdade racial.\nA iniciativa contempla a realização de diversas iniciativas de curto, médio e longo prazos e tem como objetivos: a) acelerar a liderança de pessoas negras na administração pública; b) desenvolver capacidades de atuação de servidores no enfrentamento ao racismo na administração pública federal; c) inserir a transversalidade de raça nos programas de capacitação e formação de servidores; e, d) realizar pesquisas e produção de dados para fortalecer as agendas de combate às desigualdades de gênero e raça no Brasil.\nA Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI) é uma das mais conhecidas e renomadas no tema de assuntos públicos, ciência ambiental e política. A parceria entre a Enap e a Universidade de Indiana teve início em 2016, a partir de diálogo entre a Assessoria de Cooperação Internacional e o corpo docente da SPEA (à época School of Public and Environmental Affairs).\nA cooperação entre a Enap e a Universidade de Indiana assumiu várias frentes ao longo dos últimos anos. Por meio dessa parceria, foram promovidos diversos programas e projetos, especialmente em iniciativas de formação, pesquisa e capacitação da comunidade de estudantes de graduação, pós-graduação, servidores públicos, especialistas em políticas públicas no Brasil e nos Estados Unidos. No âmbito do Programa de Desenvolvimento de Lideranças de Altos Executivos, diversas oportunidades já foram oferecidas para o público em questão. Notadamente, destaca-se os chamados Ciclos Internacionais, em que parte da capacitação é oferecida in loco, em Bloomington, Indiana, por meio da oferta do Programa Executivo de Competências para Liderança.\nO Programa Executivo de Competências para Liderança não é um treinamento convencional encontrado livremente no mercado. Este ciclo de formação foi desenhado e customizado pela\nEscola Nacional de Administração Pública (Enap) para compor a “Etapa Internacional” de um programa maior voltado para os altos executivos. O Ciclo Internacional de Desenvolvimento de\nAltos Executivos da Administração Pública Federal é um programa intensivo de educação executiva formatado para prover aos participantes treinamento avançado e instrumental para o\ndesenvolvimento de competências para o exercício da liderança, explorando novas ideias e métodos para lidar com o contexto de transformações e atuar de forma inovadora e efetiva na\nimplementação e gestão de políticas públicas. Engloba temas especializados específicos, ministrados por profissionais de renome e abordados sob ângulos particulares compatíveis com\nseus objetivos.\nA escolha da Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI) para, em parceria com a Enap, desenvolver e executar o Programa Executivo de Competências para Liderança se deve, sobretudo, a sua reconhecida e ilibada reputação, notória e comprovada especialização na capacitação em temas de administração e gestão pública para altos executivos. A Universidade de Indiana é uma instituição de ensino de renomada reputação no mundo. A Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais, responsável pelo desenho e execução do curso, é uma unidade da Universidade de Indiana dedicada ao ensino de políticas públicas com destaque para a oferta de cursos de pós-graduação, mestrado e doutorado, nas áreas de políticas públicas, gestão ambiental e administração, além de se destacar na pesquisa internacional, que permita aos estudantes uma base abrangente de conhecimento que os instrumentaliza para as experiências práticas; o que têm atraído a atenção e reunido número significativo de pessoas de diversos países em busca de formação e aperfeiçoamento profissional. Ressalte-se que o programa de pós-graduação da SPEA em assuntos públicos foi classificado, reiteradamente, desde 2016, como o número 1 dos Estados Unidos pelo US News and World Report; bem como é líder mundial em gestão pública e ambiental, classificada com as mais altas notas entre as escolas de pós-graduação de política e gestão pública do mundo.\nO TED a ser firmado busca viabilizar a participação de 11 (onze) altos executivos autoidentificados como pessoas negras do governo federal, que foram selecionados para as bolsas ofertadas pelo MIR, no âmbito de sua política de ações afirmativas, para o Programa Executivo de Competências para Liderança.\nDada a dinâmica da realização do Programa e a expertise da Enap em processos similares, o MIR optou pela realização de descentralização de recurso à Enap, para que esta operacionalize os trâmites referentes ao pagamento da fatura internacional que será emitida pela Universidade de Indiana para efetivação da inscrição dos 11 (onze) participantes contemplados pelas bolsas do MIR.": 2,
+        "Diante do quadro alarmante  (e estatístico) do uso de álcool e demais  drogas entre os povos tradicionais (fruto de fatores diversos),  a UFGD – Universidade Federal da Grande Dourados, foi convidada pelo Ministério da Mulher,  Família e dos Direitos Humanos, através da pessoa da Professora Dra. Gicelma Chacarosqui (Pró-Reitora de Extensão em Exercício), via Ofício de nº 729/2022/ GAB. SNPIR/ MMFDH para atuar em parceria no Projeto CUIDAR, com o objetivo de  desenvolver as ações com povos e comunidades tradicionais do Município para a conscientização sobre os efeitos do uso de álcool e outras drogas.\nA Pró-reitoria de Extensão e Cultura da UFGD tem um histórico de projetos desenvolvidos em andamento nas comunidades indígenas de Dourados, conforme listados abaixo:\n- Projeto Ânimo: Do Ñande Retea'e ações estruturantes em engenharia e biológicas (ODS 1, 10, 11, 12, 13, 15,16 e 17);\n- Roça Pedagógica: O regate da Flora Medicinal Tradicional com ênfase na soberania alimentar na Aldeia Jaguapiru (ODS 2);\n- Projeto Guateka: fortalecendo e aprendendo com o coletivo de mulheres indígenas Arandu Kunha da Reserva Indígena de Dourados (ODS 2,3,5 e 12);\n- biotecnologia para Todos IX: A Educação e os desafios da comunicação científica para todos em períodos de pandemia (ODS 4);\n- Transformando a realidade a partir dos saberes tradicionais indígenas (ODS 2, 11 e 12);\n- Aproximando a Universidade e Escola, teoria e prática: Oficinas de História e Cultura Indígena nos Campos de Estágio (ODS 4);\n- Rastreamento da doença renal crônica (DRC) associado a estratégias de educação e conscientização na população da Reserva Indígena de Dourados e nas bases de Estudos da UFGD (ODS 3)\n- Da Intracultura à Sobreculturalidade: A luz do observado nos grafismos para o fortalecimento identitário das aldeias (ODS 3,4,5,10,16 e 17);\n- Liga da Saúde Coletiva – Hospital da Missão (ODS 3);\n- Ações Extensionistas na Bases de Estudos da UFGD e Comunidades Indígenas de Dourados – Atendendo Comunidades Vulneráveis (ODS 4);\n- Corredor Científico, Cultural e Tecnológico do MS – (ODS 4);\n- LAIND – Laboratórios de Interculturalidade e Inclusão Digital – Jaguapiru (ODS 4 e 11).\nA FCS (Faculdade de Ciências da Saúde) da UFGD possui, além de Projetos de Extensão, projetos de pesquisa ligados às questões dos povos tradicionais (tanto curso de medicina, quanto o curso de nutrição possuem profissionais que atuam na área) e também Estágio Rural Indígena que atua especificamente na área da Saúde Rural Indígena.\nA Universidade Federal da Grande Dourados é a Universidade sediada no município de Dourados, mesmo município da Reserva Dourados. A UFGD além de possuir uma Faculdade de Assuntos Indígenas, e diversos projetos de Extensão e Pesquisas que tratam desta temática, possui quase 600 alunos indígenas matriculados em seus cursos de graduação e pós-graduação.\nNesse sentido, diante da capacidade técnica, e experiência da UFGD em atuar com povos indígenas o projeto em referência, Projeto CUIDAR, ganha dentro da Universidade o nome de  NGO'ITUKE NGAHA'A/ UFGD tem por finalidade atuar especificamente no eixo da prevenção, apesar dos demais eixos enunciados pelo Projeto CUIDAR.": 2,
+        "A Secretaria de Gestão do Sistema Nacional de Promoção da Igualdade Racial tem as seguintes atribuições:\nArt. 16.  À Secretaria de Gestão do Sistema Nacional de Promoção da Igualdade Racial compete:\nI - planejar, formular, coordenar, monitorar e avaliar a promoção das políticas no âmbito do - Sinapir;\nII - implementar, coordenar, avaliar e fortalecer o Sinapir, mediante estímulo e apoio a órgãos estaduais, municipais e do Distrito Federal na formulação e execução integrada de políticas de promoção da igualdade racial e étnica;\nIII - articular e monitorar a criação e manutenção de bancos de dados dos órgãos da administração pública federal, direta e indireta, com indicadores econômicos e sociais que contemplem os quesitos cor, raça e etnia, conforme critérios do Instituto Brasileiro de Geografia e Estatística - IBGE;\nIV - realizar e apoiar a elaboração de estudos e diagnósticos sobre as desigualdades raciais e étnicas, bem como de suas interseccionalidades;\nV - promover os instrumentos de acompanhamento, monitoramento e avaliação de políticas de promoção da igualdade racial e étnica, bem como de suas interseccionalidades;\nVI - promover soluções relacionadas à ciência de dados à área de tecnologia de informação para a promoção da igualdade racial e étnica;\nVII - definir diretrizes para a disponibilização de dados de planos, políticas, programas, projetos, serviços e ações da Secretaria, com vistas à elaboração de estudos e pesquisas; e\nVIII - realizar outras atividades determinadas pelo Ministro de Estado.\n\n\nEssas funções são realizadas por meio das Diretorias de Articulação Interfederativa, da Diretoria de Avaliação, monitoramento e gestão da Informação e da Diretoria de Políticas para Povos e comunidades de Matriz Africana e de Terreiro da Secretaria de Políticas para Quilombolas, Povos e comunidades de Matriz Africana e de Terreiro e Ciganos. Para o bom desenvolvimento dessas funções, é importante buscar parcerias e interlocutores privilegiados, com experiência e acúmulo suficientes para apoiar as atividades chave para o aperfeiçoamento e expansão da política de igualdade racial no Brasil.\n\nA Universidade de Brasília, além de histórico de desenvolvimento de capacidade técnica e quadro profissional qualificado, ainda tem uma trajetória de destaque no tocante à promoção da igualdade racial, sendo a primeira universidade federal a implementar sistema de cota racial para ingresso na graduação. Atualmente, este sistema completa 20 anos de implementação, sendo responsável pela mudança tanto do quadro discente como de conteúdo ministrado na pesquisa, no ensino e na extensão.\nRecentemente, a UNB aprovou Resolução que institui cotas para negros, quilombolas e indígenas em todos os cursos de pós-graduação, medida antecedida por adoção de ações afirmativas em 16 cursos da UnB, dentre eles pós-graduação em Direitos Humanos, Educação, Sociologia, Direito, Antropologia e outros.\n\nA UNB também conta com diversas iniciativas nacionalmente reconhecidas de aprofundamento do debate, estudos e análises sobre a questão racial, incluindo a formação de quadro docente e discente sobre estas temáticas. Destacam-se:\n\nI)\tGEPPERG – Grupo de Estudos e Pesquisas em Políticas Públicas, História, Educação das Relações Raciais e Gênero, da Faculdade de Educação, Universidade de Brasília.\nII)\tNEAB: Núcleo de Estudos Afro-Brasileiros, do Ceam - Centro de Estudos Avançados Multidisciplinares, Universidade de Brasília;  \nIII)\tMaré: Grupo de estudos sobre Cultura Jurídica e o Atlântico Negro, da Faculdade de Direito, Universidade de Brasília. \nIV)\tCEDD - Centro de Estudos sobre Desigualdade e Discriminação e LabDiv Laboratório de Informação, Tecnologia e Diversidade.  \nV)\tCoquen - Coordenação da Questão Negra da Secretaria de Direitos Humanos da UnB\n\n\n\nPor esta razão, a UNB tem todas as condições de apoiar o MIR no desenvolvimento da estratégia de implementação do projeto Redes antirracistas de pesquisa e extensão – REDES, aportando a experiência e capacidade do seu corpo docente, em articulação com os discentes, no desenvolvimento de programas de fortalecimento da pesquisa e extensão sobre políticas públicas de igualdade racial na UNB e na organização de fomento a estas atividades em outras instituições de pesquisa.\n\nArticulação dos projetos a serem selecionados com municípios integrantes do SINAPIR e com outras instâncias subnacionais relativas à promoção da igualdade rac (conselhos, delegacias especializadas, núcleos de educação das relações étnico raciais, etc) serão os pontos fortes desta iniciativa entre o MIR e a UnB.\nEste TED terá três eixos centrais: 1) Observatório de Políticas de Promoção da Igualdade Racial (OPPIR); 2) Fomento à Pesquisa e extensão em políticas públicas de igualdade racial em Núcleos de Estudos Afro-Brasileiros (NEABs) e grupos correlatos (PRO-NEABs) e 3) Fomento e estratégias de combate ao racismo e Racismo Estrutural, Institucional e Religioso em Núcleos de Práticas Júrídicas (PRO-NPJ).\nEIXO 1 - O primeiro eixo,  o Observatório de Políticas de Promoção da Igualdade Racial (OPPIR) terá dois campos de atuação: (a) como uma espécie de guarda-chuva, abarcará e  acompanhará as atividades dos outros dois eixos, o PRO-NEABs e o PRO-NPJ, estabelecendo uma organicidade entre as atividades desenvolvidas na UnB; (b) Internamente e externamente à UnB, o OPPIR desenvolverá atividades de pesquisa a fim de  monitorar, avaliar as políticas de promoção da igualdade racial, assim como buscará  incentivar e estimular a adoção de tais políticas por parte dos outros órgãos do governo federal, estados, municípios, iniciativa privada e sociedade civil. Serão desenhadas pesquisas e ações de incentivos que contemplarão os temas prioritários citados na seção acima. \nEIXO 2 - O segundo eixo, Fomento à pesquisa e extensão em políticas públicas de igualdade racial em Núcleos de Estudos Afro-Brasileiros (NEABs) e grupos correlatos (PRO-NEABs), atuará no fortalecimento da parceria MIR e o Consórcio Nacional de Neabs, Neabi (Núcleo de Estudos Afro-Brasileiros e Indígenas, e grupos correlatos vinculado à Associação Brasileira de Pesquisadores/as Negros/as.\nA Abpn se organiza, há cerca de 23 anos, em diferentes áreas que atuam de forma interdisciplinar, multidisciplinar e transdisciplinar. São treze Áreas (1) com cerca de 200 (duzentos) Neabs, Neabis e Grupos Correlatos (no qual o Geppherg e o Neab UnB, se inserem), concentrados no Consórcio Nacional de Neabis e Grupos Correlatos – o Conneabis.  Espaços que atuam prioritariamente na proposição e implementação de políticas de ações afirmativas, em todo o sistema de ensino brasileiro e junto aos governos federal, estadual, municipal e Distrito Federal; não se restringem às universidades federais (69) e estaduais, atuam junto a Institutos da Rede Federal de Educação Profissional, Científica e Tecnológica e acolhe algumas escolas secundárias, da Educação Básica. \n\nO Eixo II, se propõe a i) articular ações junto ao Conneabs no sentido de diagnosticar, avaliar, selecionar e fortalecer  políticas de ações afirmativas em curso em todas as regiões brasileiras; II) Apoiar e fortalecer as áreas que estejam alinhadas aos Eixos estabelecidos neste TED, por exemplo, a Área de Políticas de Ações Afirmativas e o Laboratório Agimcra da Abpn, que já atuam no sentido de realizar estudos e pesquisas no campo das públicas; III) Promover a aproximação entre o MIR, pesquisadores/as de Universidades, com reconhecida produção sobre políticas de ações afirmativas, e a Epaa - Escola de Políticas de Ações Afirmativas, da Abpn; bem como Secretarias, Núcleos e Coordenações de Promoção da Igualdade Racial espalhadas pelas cinco regiões brasileiras, com vistas a cumprir os objetivos do Sinapir, dentre eles realizar a formação de formadores/as (professores/as) numa perspectiva antirracista e interseccional; IV) Dar ampla divulgação aos trabalhos que vêm sendo realizados por meio de publicações. Pretende também, V) Identificar em meio à sociedade civil organizada, grupos e coletivos negros e de mulheres negras, que têm fomentado contribuições de destaque na promoção da igualdade racial e para a formulação e implementação de políticas antirracistas .  \nEIXO 3 - O terceiro eixo refere-se ao Fomento e estratégias de combate ao racismo e racismo religioso em Núcleos de Prática Jurídica (PRO-NPJ). Este eixo prevê o desenvolvimento, acompanhamento e assessoria técnicas a iniciativas antirracistas e antidiscriminatórias junto a Núcleos de Práticas Jurídicas (NPJ) vinculados a cursos de direito e apoio ao NPJ/FD.\n\n": 1,
+        "A SIN/UFG é uma unidade administrativa superior da UFG que atua no desenvolvimento, fortalecimento e concretização de políticas e ações de reconhecimento da diferença e da diversidade, de inclusão de segmentos societários historicamente discriminados e de promoção da igualdade de oportunidades e de tratamento. A SIN/UFG tem o objetivo de assegurar a inclusão que compreende as dimensões de ingresso e permanência - na educação superior de pessoas com deficiência, surdas, negras, indígenas, quilombolas, de comunidades tradicionais, povos do campo, mulheres, mães e pessoas que gestam, LGBTQIA+, migrantes, refugiadas e pertencentes a outros grupos e segmentos socialmente discriminados. A inclusão que se pretende deve acontecer no âmbito acadêmico, pedagógico e institucional da comunidade UFG.\n\nEm consonância com os princípios que possibilitam as políticas de promoção da igualdade racial do Ministério da Igualdade Racial (MIR) e de sua Secretaria de Políticas para Quilombolas, Povos e Comunidades Tradicionais de Matriz Africana, Povos de Terreiros e Ciganos (SQPT), a UFG se dispõe a somar esforços para promover avanços nas políticas de inclusão, antirracistas e antidiscriminatórias. O que se dá no âmbito deste projeto, abrigado na SIN/UFG, por meio da realização de três cursos de formação continuada de gestores/as e servidores/as públicos/as com enfoque nos direitos e políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos. A Escola Nacional de Administração Pública (ENAP) reforça uma aliança na promoção de formação continuada de gestores/as e servidores/as públicos/as ao disponibilizar em seu catálogo de cursos síncronos remotos, os três cursos avançados em “Direitos e Políticas Públicas para Quilombolas”; em “Direitos e Políticas Públicas para Povos de Terreiro e Comunidades Tradicionais de Matriz Africana”; e em “Direitos e Políticas Públicas para Povos Ciganos”. \nA presente proposta se alinha ao propósito de colaborar com um avanço na luta antirracista e antidiscriminatória a sujeitos pertencentes a segmentos societários historicamente discriminados, tais quais aqueles pertencentes a comunidades quilombolas, de povos de terreiro e comunidades tradicionais de matriz africana e povos ciganos. Fundamental é reconhecer a diversidade cultural e étnico-racial que caracteriza a sociedade brasileira, sendo fundamental também o engajamento em uma luta antirracista e em defesa e proteção dos direitos humanos para todas as pessoas. \nA formação continuada de gestores/as e servidores/as públicos/as, com um enfoque nos direitos e nas políticas públicas para quilombolas, povos e comunidades tradicionais de matriz africana e, de terreiro e povos ciganos, representa um avanço significativo nas políticas de promoção da igualdade racial e no combate ao racismo. Isto porque a formação continuada desses agentes públicos tem o potencial de promover o reconhecimento da diferença, a valorização da diversidade e a promoção da equidade.\nAssim entendido, esta proposta tem o objetivo de elaborar três cursos avançados síncronos, na modalidade remota, para assegurar a formação continuada de gestores/as e servidores/as públicos/as, sendo que esses cursos devem estar relacionados aos direitos e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos. Um segundo objetivo a ser alcançado é realizar a formação de três turmas, sendo cada uma com 25 a 30 gestores/as e servidores/as públicos/as, em cursos de 20 horas. \nEsses três cursos avançados síncronos, no modo remoto, devem se   seguir os parâmetros dos cursos síncronos remotos da Escola Nacional de Administração Pública (ENAP) para disponibilização no Catálogo de cursos da Escola, que tem o objetivo de suprir lacunas de competências transversais e de liderança em servidoras e servidores federais, estaduais e municipais. \nO objetivo desta proposta é a formação continuada de gestores/as e servidores/as públicos/as, com um enfoque nos direitos e nas políticas públicas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos, representa um avanço significativo nas políticas de promoção da igualdade racial e no combate ao racismo. Isto porque a formação continuada desses agentes públicos tem o potencial de promover o reconhecimento da diferença, a valorização da diversidade e a promoção da equidade.\nAssim entendido, esta proposta tem o objetivo de elaborar três cursos avançados síncronos, na modalidade remota, para assegurar a formação continuada de gestores/as e servidores/as públicos/as, sendo que esses cursos devem estar relacionados aos direitos e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiros e povos ciganos.  São 3 cursos síncronos (um para cada público da SQPT/MIR) ofertado para aproximadamente 25 a 30 pessoas de forma síncrona na modalidade EAD. Posteriormente, os cursos comporão o catálogo da ENAP, de modo que ficarão à disposição para novas ofertas. \nO público-alvo diretamente atendido por este projeto: (a) Entre 75 e 90 gestores/as e servidores/as públicos/as recebendo formação relacionada aos direitos constitucionais e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana, e de terreiro e povos ciganos; (b) Entre 10 e 20 agentes formadores e professores universitários que se beneficiam no aprimoramento de seus conhecimentos pela troca de saberes instituídas na formação dos cursistas.\nO público alvo indiretamente atendido por este projeto: (a) Considerando o acordado com a Escola Nacional de Administração Pública (ENAP) de que haverá a oferta no catálogo da Escola, de Curso EAD, o público atendido pode chegar a centenas de gestores/as e servidores/as públicos/as que acessarão os cursos em futuras ofertas abertas pela ENAP (c) Toda a sociedade que avança na constituição de relações mais antirracistas, cidadãs e democráticas.\nFundamental é avançar em um melhor entendimento do serviço público, por meio de seus servidores públicos, como responsável por uma urgente transformação societária que sinalize para a emergência do respeito aos princípios do direito constitucional (a soberania, a cidadania; a dignidade da pessoa humana; os valores sociais do trabalho e da livre iniciativa; o pluralismo político.) que se inspiram nos fundamentos dos direitos humanos (como o direito à vida e à liberdade, à liberdade de opinião e de expressão, o direito ao trabalho e à educação).\nRessalte-se que para que os direitos humanos se efetivem seus princípios devem estar garantidas (quais sejam: a universalidade e inalienabilidade; a indivisibilidade; a interdependência e inter-relação; a igualdade e não discriminação; a participação e inclusão; e a responsabilização e Estado de Direito) a todos os seres humanos, indistintamente. \nA estrutura dos três cursos se apresenta da seguinte forma:\nDireitos e Políticas Públicas para Quilombolas\t20 h 4unidades\t25 a 30 (vagas)\nDireitos e Políticas Públicas para Povos e Comunidades Tradicionais de Matriz Africana e de Terreiro\t20 h\t4unidades\t25 a 30 (vagas)\nDireitos e Políticas Públicas para Povos Ciganos\t20 h 4unidades\t25 a 30 (vagas)\nImportante informar que a elaboração e execução desses planos de ensino de cada um desses cursos são guiadas pelo forte compromisso com a criticidade, horizontalidade de saberes, representatividade, pluridiversidade e responsabilidade.\n\nAções necessárias para atingir a meta 1: Elaborar três cursos síncronos, na modalidade remota, para assegurar a formação continuada de gestores/as e servidores/as públicos/as. O enfoque desses cursos está relacionado aos direitos constitucionais e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos.\n\tRecrutar três docentes qualificados para a elaboração dos ementários, planos de curso, levantamento e seleção bibliográfica, planejamento de execução didática, planejamento de cronograma de realização dos cursos;\n\tInstituir um coordenador geral do projeto; recrutar um profissional para realizar a coordenação físico/financeira do projeto; recrutar um profissional para a coordenação administrativa e secretaria do projeto; recrutar um profissional da comunicação social para a execução do produto final que são os cursos assíncronos, a distância e autoinstrucionais; recrutar um profissional para a elaboração da revista do projeto de formação em “Direitos e Políticas Públicas para Povos e Comunidades”; recrutar 6 professores tutores das comunidades.  \n\tRealizar três oficinas para geração de conteúdo empírico/didático;\n\nAções necessárias para atingir a META 2: realizar formação de três turmas, cada uma com 25 a 30 gestores/as e servidores/as, totalizando 75 a 90 cursistas formados.\nExecutas os três planos de ensino dos cursos avançados, à distância, em  “Direitos e Políticas Públicas para Quilombolas”; em “Direitos e Políticas Públicas para Povos de Terreiro e Comunidades Tradicionais de Matriz Africana”; e em “Direitos e Políticas Públicas para Povos Ciganos”.\n Elaborar uma revista do projeto de formação em “Direitos e Políticas Públicas para Povos e Comunidades;\n\nA educação, especialmente a educação continuada via formação crítica e horizontalizada, é uma importante aliada no atendimento a essas necessidades e demandas. Assim sendo, este projeto de formação continuada de gestores/as e servidores/as públicos/as em cursos com enfoque nos direitos constitucionais e às políticas para quilombolas, povos e comunidades tradicionais de matriz africana e de terreiro e povos ciganos descortina um horizonte de possibilidades de aprimoramento de boas práticas no serviço público, que passa a contar com alargamento de saberes, criticidade nas percepção das relações e interações sociais, conscientização dos cruéis processos de hierarquização social, e, responsabilização por realizar a parte que lhe cabe na materialização da justiça social.": 1,
+        "O Projeto Luiza Bairros, Lentes e voz: valorização e difusão de patrimônios negros integra o rol de ações que visam o direito à memória e valorização dos patrimônios culturais negros, com destaque para a instalação da Exposição Luiza Bairros, Lentes e Voz em Brasília/Distrito Federal. A exposição destaca a atuação de Luiza Bairros no Movimento Negro, na formulação e construção de políticas públicas inclusivas, ofertando um panorama do refinado pensamento dela e suas ações em diferentes campos. A exposição Luiza Bairros: Lentes e Voz é um tributo à vida e obra dessa importante mulher negra, militante, feminista, intelectual e estadista da história brasileira e um convite para conhecer a trajetória de Luiza Bairros e refletir sobre a importância da luta por igualdade racial no Brasil.": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "tx_objeto_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 101,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9712,
+      "avg_length": 273.9,
+      "top_5_values": {
+        "O presente instrumento tem por objeto o custeio de 11 (onze) vagas do Programa Executivo de Competências para Liderança, fruto de parceria entre a Escola Nacional de Administração Pública - Enap e a Paul H. O ́Neill Escola de Assuntos Públicos e Ambientais da Universidade de Indiana (UI). O Ministério da Igualdade Racial (MIR) concederá, no âmbito da sua política de ações afirmativas, 11 (onze) bolsas no mencionado Programa, para altos executivos autoidentificados como pessoas negras do governo federal. ": 2,
+        "Fomentar ações de prevenção ao uso de álcool e outras drogas aos indígenas e gestores locais da Reserva de Dourados/MS, em atendimento as diretrizes do Projeto CUIDAR": 2,
+        "Promover atividades formativas para Povos e Comunidades Tradicionais orientadas pelas perspectivas da sustentabilidade dos territórios, da bioculturalidade e da interculturalidade.": 2,
+        "Promoção de iniciativas antirracistas, por meio do fomento a ações de pesquisa com foco na proposição e aperfeiçoamento de políticas públicas de promoção da igualdade racial.": 1,
+        "Formação para gestores públicos acerca dos direitos do Quilombolas, Povos e Comunidades Tradicionais de Matriz Africana e de Terreiro e Povos Ciganos. ": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    }
+  ]
+}

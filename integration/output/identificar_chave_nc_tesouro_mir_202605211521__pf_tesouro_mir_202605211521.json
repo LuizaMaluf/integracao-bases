@@ -1,0 +1,222 @@
+{
+  "summary": "Best candidate: ['emissao_mes'] ↔ ['emissao_mes'] (score=0.85)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "emissao_mes"
+      ],
+      "table_b_columns": [
+        "emissao_mes"
+      ],
+      "score": 0.85,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'emissao_mes' ~ 'emissao_mes'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [
+        "High null rate in emissao_mes: 28.1%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "nc_plano_interno"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.8374,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.964 >= 0.5",
+        "Value overlap: 100.0% of A values found in B",
+        "Substring relation detected: rate=0.91 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.26): 'nc_plano_interno' vs 'pf_acao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_fonte_recursos_descricao"
+      ],
+      "table_b_columns": [
+        "pf_fonte_recursos_descricao"
+      ],
+      "score": 0.8241,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (0.93): 'nc_fonte_recursos_descricao' ~ 'pf_fonte_recursos_descricao'",
+        "Both columns belong to domain group 'fonte_recurso'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_fonte_recursos"
+      ],
+      "table_b_columns": [
+        "pf_fonte_recursos"
+      ],
+      "score": 0.8088,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (0.88): 'nc_fonte_recursos' ~ 'pf_fonte_recursos'",
+        "Both columns belong to domain group 'fonte_recurso'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "favorecido_doc_descricao"
+      ],
+      "table_b_columns": [
+        "ug_favorecido_descricao"
+      ],
+      "score": 0.7868,
+      "match_rate": 0.9629629629629629,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (0.85): 'favorecido_doc_descricao' ~ 'ug_favorecido_descricao'",
+        "High match rate: 96.3% of values in A found in B"
+      ],
+      "evidence_against": [
+        "Avg value length differs: 30.9 vs 34.1"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "favorecido_doc"
+      ],
+      "table_b_columns": [
+        "ug_favorecido"
+      ],
+      "score": 0.7481,
+      "match_rate": 0.9629629629629629,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.74)",
+        "High match rate: 96.3% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_dia"
+      ],
+      "table_b_columns": [
+        "emissao_dia"
+      ],
+      "score": 0.6727,
+      "match_rate": 0.4090909090909091,
+      "cardinality": "medium",
+      "evidence_for": [
+        "High name similarity (1.00): 'emissao_dia' ~ 'emissao_dia'"
+      ],
+      "evidence_against": [
+        "Low match rate: 40.9%",
+        "High null rate in emissao_dia: 28.1%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_transferencia"
+      ],
+      "table_b_columns": [
+        "pf_inscricao"
+      ],
+      "score": 0.6364,
+      "match_rate": 0.9545454545454546,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 95.5% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "emissao_dia"
+      ],
+      "score": 0.6364,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "High name similarity (0.82): 'emissao_ano' ~ 'emissao_dia'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in emissao_ano: 28.1%",
+        "Avg value length differs: 4.0 vs 10.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "favorecido_municipio"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.22): 'favorecido_municipio' vs 'pf_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "columns_a": [
+      "emissao_mes"
+    ],
+    "table_b": "pf_tesouro_mir_202605211521",
+    "columns_b": [
+      "emissao_mes"
+    ],
+    "confidence": 0.85,
+    "justification": "High name similarity (1.00): 'emissao_mes' ~ 'emissao_mes' | High match rate: 100.0% of values in A found in B"
+  }
+}

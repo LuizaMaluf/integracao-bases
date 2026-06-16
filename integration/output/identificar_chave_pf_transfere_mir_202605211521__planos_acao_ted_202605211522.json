@@ -1,0 +1,230 @@
+{
+  "summary": "Best candidate: ['id_plano_acao'] ↔ ['id_plano_acao'] (score=1.0)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 1.0,
+      "match_rate": 1.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'id_plano_acao' ~ 'id_plano_acao'",
+        "Both columns belong to domain group 'acao'",
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.6598,
+      "match_rate": 0.006042296072507553,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (0.88): 'id_programacao' ~ 'id_programa'",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.6%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "vl_total_plano_acao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 9.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "tx_objeto_plano_acao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 273.9"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "tx_justificativa_plano_acao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 4977.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "tx_situacao_plano_acao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 8.8"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "aa_ano_plano_acao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_programacao"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.5833,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.67)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.5814,
+      "match_rate": 0.10465116279069768,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 10.5%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.5355,
+      "match_rate": 0.03488372093023256,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.50)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 3.5%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_transfere_mir_202605211521",
+    "columns_a": [
+      "id_plano_acao"
+    ],
+    "table_b": "planos_acao_ted_202605211522",
+    "columns_b": [
+      "id_plano_acao"
+    ],
+    "confidence": 1.0,
+    "justification": "High name similarity (1.00): 'id_plano_acao' ~ 'id_plano_acao' | Both columns belong to domain group 'acao' | High match rate: 100.0% of values in A found in B | Both match domain pattern 'exercicio'"
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "table_name": "data/raw/mir-simple-db/notas_de_credito_202605211521.csv",
+  "stem": "notas_de_credito_202605211521",
+  "row_count": 267,
+  "col_count": 12,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "id_nota",
+      "dtype_original": "str",
+      "unique_count": 267,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 4.1,
+      "top_5_values": {
+        "5182": 1,
+        "8392": 1,
+        "10195": 1,
+        "5181": 1,
+        "5497": 1
+      },
+      "domain_group": null,
+      "pattern": "exercicio"
+    },
+    {
+      "name": "id_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 88,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.3296,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "2644": 22,
+        "2932": 13,
+        "2905": 10,
+        "2823": 9,
+        "1254": 9
+      },
+      "domain_group": "acao",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tx_minuta_nota",
+      "dtype_original": "str",
+      "unique_count": 267,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 15.0,
+      "top_5_values": {
+        "2024MNC00005181": 1,
+        "2025MNC00008391": 1,
+        "2025MNC00010194": 1,
+        "2024MNC00005180": 1,
+        "2024MNC00005496": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_numero_nota",
+      "dtype_original": "str",
+      "unique_count": 253,
+      "null_rate": 0.0075,
+      "uniqueness_rate": 0.9547,
+      "avg_length": 12.0,
+      "top_5_values": {
+        "2025NC800015": 2,
+        "2024NC800054": 2,
+        "2024NC800013": 2,
+        "2025NC800025": 2,
+        "2025NC800006": 2
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "dt_emissao_nota",
+      "dtype_original": "str",
+      "unique_count": 265,
+      "null_rate": 0.0075,
+      "uniqueness_rate": 1.0,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "2024-08-21 10:05:06.305": 1,
+        "2025-06-17 13:24:54.685": 1,
+        "2025-10-31 15:13:16.366": 1,
+        "2024-08-21 09:58:46.670": 1,
+        "2024-10-07 12:01:56.788": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "cd_gestao_emitente_nota",
+      "dtype_original": "str",
+      "unique_count": 7,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0262,
+      "avg_length": 5.0,
+      "top_5_values": {
+        "00001": 254,
+        "36201": 3,
+        "25201": 3,
+        "11301": 3,
+        "15226": 2
+      },
+      "domain_group": null,
+      "pattern": "orgao"
+    },
+    {
+      "name": "cd_gestao_favorecida_nota",
+      "dtype_original": "str",
+      "unique_count": 39,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1461,
+      "avg_length": 5.0,
+      "top_5_values": {
+        "36201": 36,
+        "26351": 26,
+        "00001": 25,
+        "15227": 20,
+        "25201": 15
+      },
+      "domain_group": null,
+      "pattern": "orgao"
+    },
+    {
+      "name": "tx_situacao_nota",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0075,
+      "avg_length": 7.1,
+      "top_5_values": {
+        "ENVIADA": 265,
+        "PENDENTE_ENVIO": 2
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "cd_ug_emitente_nota",
+      "dtype_original": "str",
+      "unique_count": 7,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0262,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "810008": 254,
+        "364102": 3,
+        "254420": 3,
+        "114601": 3,
+        "153052": 2
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "cd_ug_favorecida_nota",
+      "dtype_original": "str",
+      "unique_count": 47,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.176,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "364102": 36,
+        "158092": 26,
+        "153056": 20,
+        "254420": 15,
+        "154041": 14
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_observacao_nota",
+      "dtype_original": "str",
+      "unique_count": 219,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.8202,
+      "avg_length": 119.3,
+      "top_5_values": {
+        "DESCENTRALIZAÇÃO DE CRÉDITO REFERENTE AO TED N° 958214 .PROCESSO N° 21290.200530/2024-93.": 6,
+        "DESCENTRALIZAÇÃO ORÇAMENTÁRIA VISANDO ATENDER TED N° 967658. PROCESSO Nº  21290.201610/2024-66.": 5,
+        "DESCENTRALIZAÇÃO VISANDO ATENDER TED 984218, PROCESSO REF. 21290.002700/2025-57": 3,
+        "DESCENTRALIZAÇÃO ORÇAMENTÁRIA VISANDO ATENDER ADITIVO DO TED N° 967623. PROCESSO Nº  21290.002463/2024-43.": 3,
+        "ESTORNO DE CREDITO PARA ATENDER PARCELA DO TED 966020. SEI 21290.201857/2024-82": 3
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 88,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.3296,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-21 11:06:38.655 -0300": 22,
+        "2026-04-21 11:06:24.863 -0300": 13,
+        "2026-04-21 11:06:31.872 -0300": 10,
+        "2026-04-21 11:06:40.888 -0300": 9,
+        "2026-04-21 11:06:46.003 -0300": 9
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "id_nota",
+      "dtype_original": "str",
+      "unique_count": 267,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 4.1,
+      "top_5_values": {
+        "5182": 1,
+        "8392": 1,
+        "10195": 1,
+        "5181": 1,
+        "5497": 1
+      },
+      "domain_group": null,
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tx_minuta_nota",
+      "dtype_original": "str",
+      "unique_count": 267,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 15.0,
+      "top_5_values": {
+        "2024MNC00005181": 1,
+        "2025MNC00008391": 1,
+        "2025MNC00010194": 1,
+        "2024MNC00005180": 1,
+        "2024MNC00005496": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "dt_emissao_nota",
+      "dtype_original": "str",
+      "unique_count": 265,
+      "null_rate": 0.0075,
+      "uniqueness_rate": 1.0,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "2024-08-21 10:05:06.305": 1,
+        "2025-06-17 13:24:54.685": 1,
+        "2025-10-31 15:13:16.366": 1,
+        "2024-08-21 09:58:46.670": 1,
+        "2024-10-07 12:01:56.788": 1
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_numero_nota",
+      "dtype_original": "str",
+      "unique_count": 253,
+      "null_rate": 0.0075,
+      "uniqueness_rate": 0.9547,
+      "avg_length": 12.0,
+      "top_5_values": {
+        "2025NC800015": 2,
+        "2024NC800054": 2,
+        "2024NC800013": 2,
+        "2025NC800025": 2,
+        "2025NC800006": 2
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "tx_observacao_nota",
+      "dtype_original": "str",
+      "unique_count": 219,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.8202,
+      "avg_length": 119.3,
+      "top_5_values": {
+        "DESCENTRALIZAÇÃO DE CRÉDITO REFERENTE AO TED N° 958214 .PROCESSO N° 21290.200530/2024-93.": 6,
+        "DESCENTRALIZAÇÃO ORÇAMENTÁRIA VISANDO ATENDER TED N° 967658. PROCESSO Nº  21290.201610/2024-66.": 5,
+        "DESCENTRALIZAÇÃO VISANDO ATENDER TED 984218, PROCESSO REF. 21290.002700/2025-57": 3,
+        "DESCENTRALIZAÇÃO ORÇAMENTÁRIA VISANDO ATENDER ADITIVO DO TED N° 967623. PROCESSO Nº  21290.002463/2024-43.": 3,
+        "ESTORNO DE CREDITO PARA ATENDER PARCELA DO TED 966020. SEI 21290.201857/2024-82": 3
+      },
+      "domain_group": "acao",
+      "pattern": null
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "summary": "Best candidate: ['dt_ingest'] ↔ ['dt_ingest'] (score=0.55)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "emissao_mes"
+      ],
+      "table_b_columns": [
+        "in_autoriza_subdescentralizacao_outro"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.21): 'emissao_mes' vs 'in_autoriza_subdescentralizacao_outro'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_mes"
+      ],
+      "table_b_columns": [
+        "in_autoriza_execucao_creditos_descentralizada"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.21): 'emissao_mes' vs 'in_autoriza_execucao_creditos_descentralizada'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "tx_codigo_programa"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.24): 'pf_acao' vs 'tx_codigo_programa'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "tx_objetivo_programa"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.22): 'pf_acao' vs 'tx_objetivo_programa'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "tx_descricao_programa"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.29): 'pf_acao' vs 'tx_descricao_programa'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "dt_recebimento_plano_beneficiario_inicio"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.21): 'pf_acao' vs 'dt_recebimento_plano_beneficiario_inicio'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "dt_recebimento_plano_beneficiario_fim"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.14): 'pf_acao' vs 'dt_recebimento_plano_beneficiario_fim'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "doc_observacao"
+      ],
+      "table_b_columns": [
+        "sigla_unidade_descentralizadora"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.18): 'doc_observacao' vs 'sigla_unidade_descentralizadora'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "doc_observacao"
+      ],
+      "table_b_columns": [
+        "in_autoriza_execucao_creditos_descentralizada"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.17): 'doc_observacao' vs 'in_autoriza_execucao_creditos_descentralizada'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_tesouro_mir_202605211521",
+    "columns_a": [
+      "dt_ingest"
+    ],
+    "table_b": "programas_ted_202605211522",
+    "columns_b": [
+      "dt_ingest"
+    ],
+    "confidence": 0.55,
+    "justification": "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "summary": "Best candidate: ['programa_governo'] ↔ ['id_programa'] (score=0.6125)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "tx_justificativa_plano_acao"
+      ],
+      "score": 0.56,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.600 >= 0.5",
+        "Substring relation detected: rate=0.75 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.23): 'programa_governo' vs 'tx_justificativa_plano_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.5532,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.58)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Pattern mismatch: 'orgao' vs 'exercicio'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dotacao_suplementar"
+      ],
+      "table_b_columns": [
+        "vl_beneficiario_especifico"
+      ],
+      "score": 0.5471,
+      "match_rate": 0.3077,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.728 >= 0.5",
+        "Substring relation detected: rate=0.91 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.27): 'dotacao_suplementar' vs 'vl_beneficiario_especifico'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "table_b_columns": [
+        "vl_beneficiario_especifico"
+      ],
+      "score": 0.5375,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.54)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 3.5 vs 9.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario_descricao_5"
+      ],
+      "table_b_columns": [
+        "vl_beneficiario_especifico"
+      ],
+      "score": 0.5375,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.54)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 9.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario"
+      ],
+      "table_b_columns": [
+        "aa_ano_plano_acao"
+      ],
+      "score": 0.53,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.51)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Pattern mismatch: 'orgao' vs 'exercicio'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario"
+      ],
+      "table_b_columns": [
+        "aa_instrumento"
+      ],
+      "score": 0.525,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.50)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Pattern mismatch: 'orgao' vs 'exercicio'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "plano_orcamentario"
+      ],
+      "table_b_columns": [
+        "vl_total_plano_acao"
+      ],
+      "score": 0.5203,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 5.0 vs 9.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_ptres_mir_202605211521",
+    "columns_a": [
+      "programa_governo"
+    ],
+    "table_b": "planos_acao_ted_202605211522",
+    "columns_b": [
+      "id_programa"
+    ],
+    "confidence": 0.6125,
+    "justification": "Moderate name similarity (0.75) | Both columns belong to domain group 'programa' | Both match domain pattern 'exercicio'"
+  }
+}

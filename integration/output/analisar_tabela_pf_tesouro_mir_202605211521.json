@@ -1,0 +1,362 @@
+{
+  "table_name": "data/raw/mir-simple-db/pf_tesouro_mir_202605211521.csv",
+  "stem": "pf_tesouro_mir_202605211521",
+  "row_count": 411,
+  "col_count": 17,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "emissao_mes",
+      "dtype_original": "str",
+      "unique_count": 33,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0803,
+      "avg_length": 8.0,
+      "top_5_values": {
+        "NOV/2025": 35,
+        "DEZ/2025": 35,
+        "DEZ/2024": 27,
+        "SET/2024": 21,
+        "NOV/2024": 20
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "emissao_dia",
+      "dtype_original": "str",
+      "unique_count": 233,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.5669,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2025-11-21": 10,
+        "2025-11-24": 8,
+        "2025-02-03": 6,
+        "2025-12-01": 6,
+        "2024-11-14": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "ug_emitente",
+      "dtype_original": "str",
+      "unique_count": 21,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0511,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "810008": 356,
+        "364102": 11,
+        "344041": 7,
+        "158092": 6,
+        "113601": 4
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "ug_emitente_descricao",
+      "dtype_original": "str",
+      "unique_count": 21,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0511,
+      "avg_length": 23.9,
+      "top_5_values": {
+        "MIR - IGUALDADE RACIAL": 356,
+        "CONSELHO NAC DE DESENV CIENT E TECNOLOGICO": 11,
+        "FUNDACAO CULTURAL PALMARES": 7,
+        "UNIVERSIDADE FEDERAL DO RECONCAVO DA BAHIA": 6,
+        "INSTITUTO DE PESQUISA ECONOMICA APLICADA": 4
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "ug_favorecido",
+      "dtype_original": "str",
+      "unique_count": 45,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1095,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "364102": 76,
+        "810008": 55,
+        "153065": 49,
+        "158092": 30,
+        "154040": 22
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "ug_favorecido_descricao",
+      "dtype_original": "str",
+      "unique_count": 45,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1095,
+      "avg_length": 33.8,
+      "top_5_values": {
+        "CONSELHO NAC DE DESENV CIENT E TECNOLOGICO": 76,
+        "MIR - IGUALDADE RACIAL": 55,
+        "UNIVERSIDADE FEDERAL DA PARAIBA": 49,
+        "UNIVERSIDADE FEDERAL DO RECONCAVO DA BAHIA": 30,
+        "FUNDACAO UNIVERSIDADE DE BRASILIA - UNB": 22
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "pf_evento",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0122,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "701457": 200,
+        "701201": 156,
+        "701459": 40,
+        "701202": 8,
+        "701400": 7
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "pf_evento_descricao",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0122,
+      "avg_length": 25.3,
+      "top_5_values": {
+        "REPASSE ENTRE ORGAOS - TED": 200,
+        "LIB REC.A RECEBER RP/TED": 156,
+        "DEVOLUCAO DE REPASSE - TED": 40,
+        "DEV.LIB.REC.RECEB.RP - TED": 8,
+        "TRANSF.REC.TED - EXERC.ANTERIO": 7
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "pf",
+      "dtype_original": "str",
+      "unique_count": 374,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.91,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "810008000012025PF000254": 3,
+        "158092263512025PF000081": 3,
+        "810008000012024PF000132": 3,
+        "810008000012025PF000009": 2,
+        "810008000012025PF000038": 2
+      },
+      "domain_group": "cpf_cnpj",
+      "pattern": null
+    },
+    {
+      "name": "pf_inscricao",
+      "dtype_original": "str",
+      "unique_count": 84,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.2044,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "946960": 52,
+        "946358": 30,
+        "958214": 25,
+        "956865": 19,
+        "966942": 15
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "pf_acao",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0049,
+      "avg_length": 1.1,
+      "top_5_values": {
+        "8": 363,
+        "10": 48
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "pf_acao_descricao",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0049,
+      "avg_length": 34.5,
+      "top_5_values": {
+        "TRANSFERENCIA DE RECURSO FINANCEIRO": 363,
+        "DEVOLUCAO DE RECURSO FINANCEIRO": 48
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "pf_fonte_recursos",
+      "dtype_original": "str",
+      "unique_count": 18,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0438,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "1000000000": 116,
+        "1000A0034X": 87,
+        "1444000000": 74,
+        "1000A003OM": 30,
+        "1000A003OL": 25
+      },
+      "domain_group": "fonte_recurso",
+      "pattern": null
+    },
+    {
+      "name": "pf_fonte_recursos_descricao",
+      "dtype_original": "str",
+      "unique_count": 18,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0438,
+      "avg_length": 26.7,
+      "top_5_values": {
+        "RECURSOS LIVRES DA UNIAO": 116,
+        "DESPESAS DISCRICIONARIAS GERAIS": 87,
+        "DEM.APL.REC.TIT.TN,EX.RF.DIV.PUB.": 74,
+        "DETALHAMENTO MIR - SEPAR": 30,
+        "DETALHAMENTO MIR SQPT": 25
+      },
+      "domain_group": "fonte_recurso",
+      "pattern": null
+    },
+    {
+      "name": "doc_observacao",
+      "dtype_original": "str",
+      "unique_count": 346,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.8418,
+      "avg_length": 113.5,
+      "top_5_values": {
+        "REPASSE FINANCEIRO PARA ATENDER O TED 979720. PROCESSO SEI 21290.002528/2025-31": 8,
+        "REPASSE FINANCEIRO VISANDO ATENDER TED 966942. PROCESSO 21290.201736/2024-31.": 6,
+        "DEVOLUCAO DE FINANCEIRO NAO UTILIZADO, TED 979720": 4,
+        "REPASSE FINANCEIRO VISANDO ATENDER TED 946358, PROCESSO 21290.202304/2023-66.": 4,
+        "REPASSE FINANCEIRO PARA ATENDER O TED 972101. PROCESSO SEI 21290.200892/2024-84.": 3
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "pf_valor_linha",
+      "dtype_original": "str",
+      "unique_count": 283,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.6886,
+      "avg_length": 8.7,
+      "top_5_values": {
+        "500000.00": 13,
+        "250000.00": 11,
+        "300000.00": 10,
+        "200000.00": 10,
+        "1000000.00": 10
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 3,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0073,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-08 14:20:33.993 -0300": 373,
+        "2026-04-09 12:07:18.480 -0300": 34,
+        "2026-04-17 15:40:52.755 -0300": 4
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "pf",
+      "dtype_original": "str",
+      "unique_count": 374,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.91,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "810008000012025PF000254": 3,
+        "158092263512025PF000081": 3,
+        "810008000012024PF000132": 3,
+        "810008000012025PF000009": 2,
+        "810008000012025PF000038": 2
+      },
+      "domain_group": "cpf_cnpj",
+      "pattern": null
+    },
+    {
+      "name": "doc_observacao",
+      "dtype_original": "str",
+      "unique_count": 346,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.8418,
+      "avg_length": 113.5,
+      "top_5_values": {
+        "REPASSE FINANCEIRO PARA ATENDER O TED 979720. PROCESSO SEI 21290.002528/2025-31": 8,
+        "REPASSE FINANCEIRO VISANDO ATENDER TED 966942. PROCESSO 21290.201736/2024-31.": 6,
+        "DEVOLUCAO DE FINANCEIRO NAO UTILIZADO, TED 979720": 4,
+        "REPASSE FINANCEIRO VISANDO ATENDER TED 946358, PROCESSO 21290.202304/2023-66.": 4,
+        "REPASSE FINANCEIRO PARA ATENDER O TED 972101. PROCESSO SEI 21290.200892/2024-84.": 3
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "pf_valor_linha",
+      "dtype_original": "str",
+      "unique_count": 283,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.6886,
+      "avg_length": 8.7,
+      "top_5_values": {
+        "500000.00": 13,
+        "250000.00": 11,
+        "300000.00": 10,
+        "200000.00": 10,
+        "1000000.00": 10
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "emissao_dia",
+      "dtype_original": "str",
+      "unique_count": 233,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.5669,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2025-11-21": 10,
+        "2025-11-24": 8,
+        "2025-02-03": 6,
+        "2025-12-01": 6,
+        "2024-11-14": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "summary": "Best candidate: ['favorecido_doc'] ↔ ['cd_ug_favorecida_nota'] (score=0.6778)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "favorecido_doc"
+      ],
+      "table_b_columns": [
+        "cd_ug_favorecida_nota"
+      ],
+      "score": 0.6778,
+      "match_rate": 0.9259259259259259,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.57)",
+        "High match rate: 92.6% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.20): 'emissao_ano' vs 'dt_ingest'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_emissao_nota"
+      ],
+      "score": 0.6192,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.77)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in emissao_ano: 28.1%",
+        "Avg value length differs: 4.0 vs 23.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_ug_responsavel"
+      ],
+      "table_b_columns": [
+        "cd_ug_favorecida_nota"
+      ],
+      "score": 0.5658,
+      "match_rate": 0.6666666666666666,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate match rate: 66.7%"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.525,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.50)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in emissao_ano: 28.1%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "favorecido_municipio"
+      ],
+      "table_b_columns": [
+        "cd_ug_favorecida_nota"
+      ],
+      "score": 0.5207,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in favorecido_municipio: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "favorecido_doc"
+      ],
+      "table_b_columns": [
+        "cd_ug_emitente_nota"
+      ],
+      "score": 0.5194,
+      "match_rate": 0.15,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.784 >= 0.5",
+        "Substring relation detected: rate=0.98 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.06): 'favorecido_doc' vs 'cd_ug_emitente_nota'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "tx_minuta_nota"
+      ],
+      "score": 0.518,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in emissao_ano: 28.1%",
+        "Avg value length differs: 4.0 vs 15.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "favorecido_municipio"
+      ],
+      "table_b_columns": [
+        "cd_gestao_favorecida_nota"
+      ],
+      "score": 0.5056,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in favorecido_municipio: 71.9%",
+        "Pattern mismatch: 'exercicio' vs 'orgao'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "columns_a": [
+      "favorecido_doc"
+    ],
+    "table_b": "notas_de_credito_202605211521",
+    "columns_b": [
+      "cd_ug_favorecida_nota"
+    ],
+    "confidence": 0.6778,
+    "justification": "Moderate name similarity (0.57) | High match rate: 92.6% of values in A found in B"
+  }
+}

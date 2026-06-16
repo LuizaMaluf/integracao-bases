@@ -1,0 +1,232 @@
+{
+  "summary": "Best candidate: ['programa_governo'] ↔ ['programa_governo'] (score=1.0)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "programa_governo"
+      ],
+      "score": 1.0,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'programa_governo' ~ 'programa_governo'",
+        "Both columns belong to domain group 'programa'",
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "High null rate in programa_governo: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo_descricao"
+      ],
+      "table_b_columns": [
+        "programa_governo_descricao"
+      ],
+      "score": 0.85,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'programa_governo_descricao' ~ 'programa_governo_descricao'",
+        "Both columns belong to domain group 'programa'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [
+        "High null rate in programa_governo_descricao: 71.9%",
+        "Avg value length differs: 59.1 vs 54.7"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "acao_governo"
+      ],
+      "table_b_columns": [
+        "plano_orcamentario_descricao_4"
+      ],
+      "score": 0.85,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=1.000 >= 0.5",
+        "Value overlap: 100.0% of A values found in B",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.24): 'acao_governo' vs 'plano_orcamentario_descricao_4'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "acao_governo"
+      ],
+      "table_b_columns": [
+        "acao_governo"
+      ],
+      "score": 0.85,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'acao_governo' ~ 'acao_governo'",
+        "Both columns belong to domain group 'acao'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [
+        "High null rate in acao_governo: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "acao_governo_descricao"
+      ],
+      "table_b_columns": [
+        "acao_governo_descricao"
+      ],
+      "score": 0.85,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'acao_governo_descricao' ~ 'acao_governo_descricao'",
+        "Both columns belong to domain group 'acao'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [
+        "High null rate in acao_governo_descricao: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ptres"
+      ],
+      "table_b_columns": [
+        "ptres"
+      ],
+      "score": 0.85,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'ptres' ~ 'ptres'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_natureza_despesa_descricao"
+      ],
+      "table_b_columns": [
+        "natureza_despesa_descricao"
+      ],
+      "score": 0.8309,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (0.95): 'nc_natureza_despesa_descricao' ~ 'natureza_despesa_descricao'",
+        "Both columns belong to domain group 'natureza_despesa'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [
+        "Avg value length differs: 39.5 vs 30.9"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "nc_natureza_despesa"
+      ],
+      "table_b_columns": [
+        "natureza_despesa"
+      ],
+      "score": 0.82,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (0.91): 'nc_natureza_despesa' ~ 'natureza_despesa'",
+        "Both columns belong to domain group 'natureza_despesa'",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "plano_orcamentario_descricao_3"
+      ],
+      "score": 0.7565,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "High null rate in programa_governo: 71.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_ano"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.20): 'emissao_ano' vs 'dt_ingest'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "nc_tesouro_mir_202605211521",
+    "columns_a": [
+      "programa_governo"
+    ],
+    "table_b": "pf_ptres_mir_202605211521",
+    "columns_b": [
+      "programa_governo"
+    ],
+    "confidence": 1.0,
+    "justification": "High name similarity (1.00): 'programa_governo' ~ 'programa_governo' | Both columns belong to domain group 'programa' | High match rate: 100.0% of values in A found in B | Both match domain pattern 'exercicio'"
+  }
+}

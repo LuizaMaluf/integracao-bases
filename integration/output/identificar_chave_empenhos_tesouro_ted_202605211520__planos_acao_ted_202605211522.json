@@ -1,0 +1,237 @@
+{
+  "summary": "Best candidate: ['ne_ccor_ano_emissao'] ↔ ['aa_instrumento'] (score=0.893)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "aa_instrumento"
+      ],
+      "score": 0.893,
+      "match_rate": 0.6667,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.980 >= 0.5",
+        "Format match: both columns match pattern 'exercicio'",
+        "Value overlap: 66.7% of A values found in B",
+        "Substring relation detected: rate=0.98 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.18): 'ne_ccor_ano_emissao' vs 'aa_instrumento'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "restos_a_pagar_inscritos"
+      ],
+      "table_b_columns": [
+        "vl_total_plano_acao"
+      ],
+      "score": 0.6272,
+      "match_rate": 0.5,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.792 >= 0.5",
+        "Value overlap: 50.0% of A values found in B",
+        "Substring relation detected: rate=0.99 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.28): 'restos_a_pagar_inscritos' vs 'vl_total_plano_acao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "restos_a_pagar_inscritos"
+      ],
+      "table_b_columns": [
+        "vl_beneficiario_especifico"
+      ],
+      "score": 0.6272,
+      "match_rate": 0.5,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.792 >= 0.5",
+        "Value overlap: 50.0% of A values found in B",
+        "Substring relation detected: rate=0.99 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.16): 'restos_a_pagar_inscritos' vs 'vl_beneficiario_especifico'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "dt_fim_vigencia"
+      ],
+      "score": 0.6244,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.784 >= 0.5",
+        "Substring relation detected: rate=0.98 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.18): 'ne_ccor_ano_emissao' vs 'dt_fim_vigencia'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'programa'",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "vl_beneficiario_especifico"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'empenho'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 9.3"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "aa_ano_plano_acao"
+      ],
+      "score": 0.5718,
+      "match_rate": 0.2857142857142857,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 28.6%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "programa_governo"
+      ],
+      "table_b_columns": [
+        "sq_instrumento"
+      ],
+      "score": 0.5264,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.504 >= 0.5",
+        "Substring relation detected: rate=0.63 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.13): 'programa_governo' vs 'sq_instrumento'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "tx_situacao_plano_acao"
+      ],
+      "score": 0.5207,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 8.8"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "columns_a": [
+      "ne_ccor_ano_emissao"
+    ],
+    "table_b": "planos_acao_ted_202605211522",
+    "columns_b": [
+      "aa_instrumento"
+    ],
+    "confidence": 0.893,
+    "justification": "Content-promoted: content_score=0.980 >= 0.5 | Format match: both columns match pattern 'exercicio' | Value overlap: 66.7% of A values found in B | Substring relation detected: rate=0.98 (possible Derived Key)"
+  }
+}

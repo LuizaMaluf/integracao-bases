@@ -1,0 +1,274 @@
+{
+  "table_name": "data/raw/mir-simple-db/pf_transfere_mir_202605211521.csv",
+  "stem": "pf_transfere_mir_202605211521",
+  "row_count": 331,
+  "col_count": 11,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "id_programacao",
+      "dtype_original": "str",
+      "unique_count": 331,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 4.4,
+      "top_5_values": {
+        "7665": 1,
+        "2965": 1,
+        "15699": 1,
+        "6750": 1,
+        "8710": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "id_plano_acao",
+      "dtype_original": "str",
+      "unique_count": 86,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.2598,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "1375": 42,
+        "1384": 23,
+        "2644": 23,
+        "2604": 16,
+        "1161": 9
+      },
+      "domain_group": "acao",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tp_pf_tipo_programacao",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.003,
+      "avg_length": 1.0,
+      "top_5_values": {
+        "T": 331
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_minuta_programacao",
+      "dtype_original": "str",
+      "unique_count": 331,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 13.0,
+      "top_5_values": {
+        "2024MPF007701": 1,
+        "2023MPF003001": 1,
+        "2026MPF015735": 1,
+        "2024MPF006786": 1,
+        "2025MPF008746": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_numero_programacao",
+      "dtype_original": "str",
+      "unique_count": 330,
+      "null_rate": 0.003,
+      "uniqueness_rate": 1.0,
+      "avg_length": 12.0,
+      "top_5_values": {
+        "2024PF000233": 1,
+        "2023PF000057": 1,
+        "2026PF000068": 1,
+        "2024PF000169": 1,
+        "2025PF000065": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_situacao_programacao",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.006,
+      "avg_length": 7.0,
+      "top_5_values": {
+        "ENVIADA": 330,
+        "PENDENTE_ENVIO": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_observacao_programacao",
+      "dtype_original": "str",
+      "unique_count": 308,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9305,
+      "avg_length": 113.9,
+      "top_5_values": {
+        "REPASSE FINANCEIRO PARA ATENDER O TED 979720. PROCESSO SEI 21290.002528/2025-31": 5,
+        "ATENDER TED 984446, FIRMADO ENTRE O MIR E IFG. PROCESSO REF. 21290.003389/2025-63": 3,
+        "REPASSE FINANCEIRO VISANDO ATENDER TED 966942. PROCESSO 21290.201736/2024-31.": 3,
+        "REPASSE FINANCEIRO PARA ATENDER TED Nº 977838. PROCESSO REF. 21290.000819/2025-95": 3,
+        "REPASSE FINANCEIRO PARA ATENDER O TED 972101. PROCESSO SEI 21290.200892/2024-84.": 3
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "ug_emitente_programacao",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.003,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "810008": 331
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "ug_favorecida_programacao",
+      "dtype_original": "str",
+      "unique_count": 45,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.136,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "364102": 72,
+        "153065": 42,
+        "158092": 27,
+        "154040": 19,
+        "254420": 19
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "dh_recebimento_programacao",
+      "dtype_original": "str",
+      "unique_count": 330,
+      "null_rate": 0.003,
+      "uniqueness_rate": 1.0,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "2024-12-19 10:21:50.863": 1,
+        "2023-12-06 10:30:50.383": 1,
+        "2026-04-16 10:28:55.517": 1,
+        "2024-10-30 09:04:34.092": 1,
+        "2025-03-06 15:26:38.628": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 86,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.2598,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-21 11:06:21.795 -0300": 42,
+        "2026-04-21 11:06:45.417 -0300": 23,
+        "2026-04-21 11:06:39.397 -0300": 23,
+        "2026-04-21 11:06:48.544 -0300": 16,
+        "2026-04-21 11:06:36.103 -0300": 9
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "id_programacao",
+      "dtype_original": "str",
+      "unique_count": 331,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 4.4,
+      "top_5_values": {
+        "7665": 1,
+        "2965": 1,
+        "15699": 1,
+        "6750": 1,
+        "8710": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "tx_minuta_programacao",
+      "dtype_original": "str",
+      "unique_count": 331,
+      "null_rate": 0.0,
+      "uniqueness_rate": 1.0,
+      "avg_length": 13.0,
+      "top_5_values": {
+        "2024MPF007701": 1,
+        "2023MPF003001": 1,
+        "2026MPF015735": 1,
+        "2024MPF006786": 1,
+        "2025MPF008746": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_numero_programacao",
+      "dtype_original": "str",
+      "unique_count": 330,
+      "null_rate": 0.003,
+      "uniqueness_rate": 1.0,
+      "avg_length": 12.0,
+      "top_5_values": {
+        "2024PF000233": 1,
+        "2023PF000057": 1,
+        "2026PF000068": 1,
+        "2024PF000169": 1,
+        "2025PF000065": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "dh_recebimento_programacao",
+      "dtype_original": "str",
+      "unique_count": 330,
+      "null_rate": 0.003,
+      "uniqueness_rate": 1.0,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "2024-12-19 10:21:50.863": 1,
+        "2023-12-06 10:30:50.383": 1,
+        "2026-04-16 10:28:55.517": 1,
+        "2024-10-30 09:04:34.092": 1,
+        "2025-03-06 15:26:38.628": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "tx_observacao_programacao",
+      "dtype_original": "str",
+      "unique_count": 308,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.9305,
+      "avg_length": 113.9,
+      "top_5_values": {
+        "REPASSE FINANCEIRO PARA ATENDER O TED 979720. PROCESSO SEI 21290.002528/2025-31": 5,
+        "ATENDER TED 984446, FIRMADO ENTRE O MIR E IFG. PROCESSO REF. 21290.003389/2025-63": 3,
+        "REPASSE FINANCEIRO VISANDO ATENDER TED 966942. PROCESSO 21290.201736/2024-31.": 3,
+        "REPASSE FINANCEIRO PARA ATENDER TED Nº 977838. PROCESSO REF. 21290.000819/2025-95": 3,
+        "REPASSE FINANCEIRO PARA ATENDER O TED 972101. PROCESSO SEI 21290.200892/2024-84.": 3
+      },
+      "domain_group": "programa",
+      "pattern": null
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "table_name": "data/raw/mir-simple-db/empenhos_tesouro_ted_202605211520.csv",
+  "stem": "empenhos_tesouro_ted_202605211520",
+  "row_count": 735366,
+  "col_count": 25,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "programa_governo",
+      "dtype_original": "str",
+      "unique_count": 111,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0002,
+      "avg_length": 3.6,
+      "top_5_values": {
+        "5013": 439495,
+        "32": 148119,
+        "2204": 46723,
+        "5012": 33671,
+        "5020": 9108
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "programa_governo_descricao",
+      "dtype_original": "str",
+      "unique_count": 99,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0001,
+      "avg_length": 53.3,
+      "top_5_values": {
+        "EDUCACAO SUPERIOR - GRADUACAO, POS-GRADUACAO, ENSINO, PESQUI": 439644,
+        "PROGRAMA DE GESTAO E MANUTENCAO DO PODER EXECUTIVO": 148119,
+        "BRASIL NA FRONTEIRA DO CONHECIMENTO": 46723,
+        "EDUCACAO PROFISSIONAL E TECNOLOGICA": 33674,
+        "DESENVOLVIMENTO CIENTIFICO, TECNOLOGICO E PRODUTIVO EM SAUDE": 9108
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "acao_governo",
+      "dtype_original": "str",
+      "unique_count": 398,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0005,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "20RK": 307672,
+        "2000": 51571,
+        "0487": 50411,
+        "20TP": 28050,
+        "20RL": 27820
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "acao_governo_descricao",
+      "dtype_original": "str",
+      "unique_count": 388,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0005,
+      "avg_length": 51.7,
+      "top_5_values": {
+        "FUNCIONAMENTO DE INSTITUICOES FEDERAIS DE ENSINO SUPERIOR": 307672,
+        "ADMINISTRACAO DA UNIDADE": 51571,
+        "CONCESSAO DE BOLSAS DE ESTUDO NO ENSINO SUPERIOR": 50411,
+        "ATIVOS CIVIS DA UNIAO": 28050,
+        "FUNCIONAMENTO DAS INSTITUICOES DA REDE FEDERAL DE EDUCACAO P": 27820
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "emissao_mes",
+      "dtype_original": "str",
+      "unique_count": 13,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0,
+      "avg_length": 8.0,
+      "top_5_values": {
+        "DEZ/2023": 126036,
+        "NOV/2023": 76016,
+        "OUT/2023": 66516,
+        "AGO/2023": 61233,
+        "SET/2023": 60263
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "emissao_dia",
+      "dtype_original": "str",
+      "unique_count": 290,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0004,
+      "avg_length": 9.9,
+      "top_5_values": {
+        "31/12/2023": 31987,
+        "000/2023": 31500,
+        "01/12/2023": 9565,
+        "27/12/2023": 7472,
+        "11/12/2023": 7353
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "ne_ccor",
+      "dtype_original": "str",
+      "unique_count": 125428,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1706,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "154003152792023NE000253": 6128,
+        "114601113012023NE000885": 3723,
+        "154040152572023NE000735": 2578,
+        "153063152302023NE000001": 2549,
+        "154040152572023NE000311": 2221
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "ne_num_processo",
+      "dtype_original": "str",
+      "unique_count": 46872,
+      "null_rate": 0.0001,
+      "uniqueness_rate": 0.0637,
+      "avg_length": 3.7,
+      "top_5_values": {
+        "9": 597019,
+        "8": 5750,
+        "00000000000": 2791,
+        "23073000030202362": 2055,
+        "23070000341202351": 1039
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "ne_info_complementar",
+      "dtype_original": "str",
+      "unique_count": 13414,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0182,
+      "avg_length": 15.7,
+      "top_5_values": {
+        "NAO SE APLICA": 597019,
+        "SEM INFORMACAO": 63197,
+        "15305609999999999 - UASG MINUTA: 153056": 733,
+        "15316405000902023 - UASG MINUTA: 153164": 564,
+        "15306305000022019 - UASG MINUTA: 153063": 536
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "ne_ccor_descricao",
+      "dtype_original": "str",
+      "unique_count": 102981,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.14,
+      "avg_length": 140.4,
+      "top_5_values": {
+        "MENSALIDADES DE BOLSISTAS NO PAIS TED SEM VINCULO COM TED": 7966,
+        "ATENDER AAE": 6130,
+        "PARA ATENDER DEMANDA COM VIAGENS DE SERVIDORES LOTADOS NA ADMINISTRACAO CENTRAL E SUPERINTENDENCIAS ESTADUAIS DO IBGE.": 4176,
+        "C. CUSTO: SPI.      PROT:1111(174683,47)      SEI 23106.028455/2023-10.SERVICO DE FORNECIMENTO DE ENERGIA ELETRICA.2023ND002138.             DISPENSA 07522/2021.": 2578,
+        "EMPENHO ESTIMATIVO PARA CUSTEAR DESPESAS COM DIARIAS ATENDENDO A(O) VICE-REITORIA/APOIO AS ATIVIDADES MULTICAMPI NO EXERCICIO DE 2023. REC.SPO.": 2549
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "doc_observacao",
+      "dtype_original": "str",
+      "unique_count": 468108,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.6366,
+      "avg_length": 150.8,
+      "top_5_values": {
+        "NAO SE APLICA": 31500,
+        "INSCRICAO DE EMPENHOS EM RESTOS A PAGAR NAO PROCESSADOS A LIQUIDAR E EM LIQUI-DACAO CONFORME INDICACAO DO ORDENADOR DE DESPESA.": 24517,
+        "INSCRICAO DE RESTOS A PAGAR PROCESSADOS - PRIMEIRO DIA 31DEZ23": 6489,
+        "ANULACAO": 1070,
+        "REFORCO": 867
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "natureza_despesa",
+      "dtype_original": "str",
+      "unique_count": 97,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0001,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "339039": 151508,
+        "339018": 81952,
+        "339030": 80709,
+        "339014": 68356,
+        "339020": 51112
+      },
+      "domain_group": "natureza_despesa",
+      "pattern": null
+    },
+    {
+      "name": "natureza_despesa_descricao",
+      "dtype_original": "str",
+      "unique_count": 51,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0001,
+      "avg_length": 34.2,
+      "top_5_values": {
+        "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA": 151508,
+        "AUXILIO FINANCEIRO A ESTUDANTES": 82044,
+        "MATERIAL DE CONSUMO": 80864,
+        "DIARIAS - PESSOAL CIVIL": 68363,
+        "AUXILIO FINANCEIRO A PESQUISADORES": 63500
+      },
+      "domain_group": "natureza_despesa",
+      "pattern": null
+    },
+    {
+      "name": "ne_ccor_favorecido",
+      "dtype_original": "str",
+      "unique_count": 28111,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0382,
+      "avg_length": 10.9,
+      "top_5_values": {
+        "364102": 21313,
+        "00000000000191": 14745,
+        "154003": 14319,
+        "114601": 14053,
+        "154040": 12811
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "ne_ccor_favorecido_descricao",
+      "dtype_original": "str",
+      "unique_count": 27462,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0373,
+      "avg_length": 33.8,
+      "top_5_values": {
+        "CONSELHO NAC DE DESENV CIENT E TECNOLOGICO": 21313,
+        "BANCO DO BRASIL SA": 16110,
+        "FUND.COORD.DE APERF.DE PESSOAL NIVEL SUPERIOR": 14319,
+        "FUNDACAO IBGE-ADMINISTRACAO CENTRAL/RJ": 14053,
+        "FUNDACAO UNIVERSIDADE DE BRASILIA - UNB": 12811
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "ne_ccor_ano_emissao",
+      "dtype_original": "str",
+      "unique_count": 15,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "2023": 633612,
+        "2022": 83555,
+        "2021": 12044,
+        "2020": 4557,
+        "2019": 697
+      },
+      "domain_group": "empenho",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "ptres",
+      "dtype_original": "str",
+      "unique_count": 3615,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0049,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "170062": 47514,
+        "169756": 30710,
+        "170136": 29889,
+        "169711": 28926,
+        "169875": 27368
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "fonte_recursos_detalhada",
+      "dtype_original": "str",
+      "unique_count": 1176,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0016,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "1000000000": 470796,
+        "1444000000": 100786,
+        "1000A00237": 30580,
+        "1050A000AP": 10928,
+        "1002000000": 8770
+      },
+      "domain_group": "fonte_recurso",
+      "pattern": null
+    },
+    {
+      "name": "fonte_recursos_detalhada_descricao",
+      "dtype_original": "str",
+      "unique_count": 977,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0013,
+      "avg_length": 24.9,
+      "top_5_values": {
+        "RECURSOS LIVRES DA UNIAO": 471235,
+        "DEM.APL.REC.TIT.TN,EX.RF.DIV.PUB.": 101033,
+        "DPB-CAPES": 30580,
+        "PREST.SERVICOS FUB/FUNDO": 10928,
+        "ATIVIDADES-FIM DA SEGURIDADE SOCIAL": 8771
+      },
+      "domain_group": "fonte_recurso",
+      "pattern": null
+    },
+    {
+      "name": "despesas_empenhadas",
+      "dtype_original": "str",
+      "unique_count": 64082,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0871,
+      "avg_length": 4.7,
+      "top_5_values": {
+        "0.00": 597339,
+        "12000.00": 1599,
+        "10000.00": 1528,
+        "20000.00": 1412,
+        "1000.00": 1408
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "despesas_liquidadas",
+      "dtype_original": "str",
+      "unique_count": 94218,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1281,
+      "avg_length": 4.9,
+      "top_5_values": {
+        "0.00": 510875,
+        "300.00": 2654,
+        "120.54": 2500,
+        "400.00": 1960,
+        "2000.00": 1647
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "despesas_pagas",
+      "dtype_original": "str",
+      "unique_count": 138538,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1884,
+      "avg_length": 5.1,
+      "top_5_values": {
+        "0.00": 439632,
+        "300.00": 2615,
+        "120.54": 2523,
+        "400.00": 1871,
+        "800.00": 1384
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "restos_a_pagar_inscritos",
+      "dtype_original": "str",
+      "unique_count": 19678,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0268,
+      "avg_length": 4.1,
+      "top_5_values": {
+        "0.00": 703800,
+        "25000.00": 2136,
+        "24000.00": 617,
+        "12000.00": 254,
+        "100.00": 185
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "restos_a_pagar_pagos",
+      "dtype_original": "str",
+      "unique_count": 43339,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0589,
+      "avg_length": 4.3,
+      "top_5_values": {
+        "0.00": 665730,
+        "25000.00": 1587,
+        "100.00": 1106,
+        "400.00": 585,
+        "24000.00": 491
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 584,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0008,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-14 12:04:44.161 -0300": 1548,
+        "2026-04-14 12:04:44.159 -0300": 1546,
+        "2026-04-14 12:04:44.160 -0300": 1545,
+        "2026-04-21 17:13:21.169 -0300": 1538,
+        "2026-04-21 17:13:21.170 -0300": 1531
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "doc_observacao",
+      "dtype_original": "str",
+      "unique_count": 468108,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.6366,
+      "avg_length": 150.8,
+      "top_5_values": {
+        "NAO SE APLICA": 31500,
+        "INSCRICAO DE EMPENHOS EM RESTOS A PAGAR NAO PROCESSADOS A LIQUIDAR E EM LIQUI-DACAO CONFORME INDICACAO DO ORDENADOR DE DESPESA.": 24517,
+        "INSCRICAO DE RESTOS A PAGAR PROCESSADOS - PRIMEIRO DIA 31DEZ23": 6489,
+        "ANULACAO": 1070,
+        "REFORCO": 867
+      },
+      "domain_group": "acao",
+      "pattern": null
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "summary": "Best candidate: ['pf_inscricao'] ↔ ['sq_instrumento'] (score=0.658)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "pf_inscricao"
+      ],
+      "table_b_columns": [
+        "sq_instrumento"
+      ],
+      "score": 0.658,
+      "match_rate": 0.9880952380952381,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High match rate: 98.8% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "dt_inicio_vigencia"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.16): 'pf_acao' vs 'dt_inicio_vigencia'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "dt_fim_vigencia"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.27): 'pf_acao' vs 'dt_fim_vigencia'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "vl_beneficiario_especifico"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.24): 'pf_acao' vs 'vl_beneficiario_especifico'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "sq_instrumento"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.19): 'pf_acao' vs 'sq_instrumento'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "doc_observacao"
+      ],
+      "table_b_columns": [
+        "vl_chamamento_publico"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.17): 'doc_observacao' vs 'vl_chamamento_publico'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "doc_observacao"
+      ],
+      "table_b_columns": [
+        "aa_instrumento"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.07): 'doc_observacao' vs 'aa_instrumento'",
+        "Format mismatch: 'None' vs 'exercicio'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_valor_linha"
+      ],
+      "table_b_columns": [
+        "vl_chamamento_publico"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.17): 'pf_valor_linha' vs 'vl_chamamento_publico'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.4625,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_tesouro_mir_202605211521",
+    "columns_a": [
+      "pf_inscricao"
+    ],
+    "table_b": "planos_acao_ted_202605211522",
+    "columns_b": [
+      "sq_instrumento"
+    ],
+    "confidence": 0.658,
+    "justification": "High match rate: 98.8% of values in A found in B"
+  }
+}

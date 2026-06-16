@@ -1,0 +1,224 @@
+{
+  "summary": "Best candidate: ['cd_ug_emitente_nota'] ↔ ['ug_emitente'] (score=0.7567)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "cd_ug_emitente_nota"
+      ],
+      "table_b_columns": [
+        "ug_emitente"
+      ],
+      "score": 0.7567,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.73)",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "cd_ug_favorecida_nota"
+      ],
+      "table_b_columns": [
+        "ug_favorecido"
+      ],
+      "score": 0.7485,
+      "match_rate": 0.9361702127659575,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.76)",
+        "High match rate: 93.6% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_ug_emitente_nota"
+      ],
+      "table_b_columns": [
+        "ug_favorecido"
+      ],
+      "score": 0.6312,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_nota"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.29): 'id_nota' vs 'pf_acao'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "pf"
+      ],
+      "score": 0.6188,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.768 >= 0.5",
+        "Substring relation detected: rate=0.96 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.00): 'cd_gestao_emitente_nota' vs 'pf'",
+        "Format mismatch: 'orgao' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "pf_acao_descricao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 34.6"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "doc_observacao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 115.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_favorecida_nota"
+      ],
+      "table_b_columns": [
+        "pf_acao"
+      ],
+      "score": 0.6048,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.728 >= 0.5",
+        "Substring relation detected: rate=0.91 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.19): 'cd_gestao_favorecida_nota' vs 'pf_acao'",
+        "Format mismatch: 'orgao' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_favorecida_nota"
+      ],
+      "table_b_columns": [
+        "ug_favorecido"
+      ],
+      "score": 0.5711,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.63)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "notas_de_credito_202605211521",
+    "columns_a": [
+      "cd_ug_emitente_nota"
+    ],
+    "table_b": "pf_tesouro_mir_202605211521",
+    "columns_b": [
+      "ug_emitente"
+    ],
+    "confidence": 0.7567,
+    "justification": "Moderate name similarity (0.73) | High match rate: 100.0% of values in A found in B"
+  }
+}

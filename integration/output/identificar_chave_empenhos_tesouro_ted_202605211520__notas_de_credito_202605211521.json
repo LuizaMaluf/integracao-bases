@@ -1,0 +1,220 @@
+{
+  "summary": "Best candidate: ['ne_ccor_ano_emissao'] ↔ ['tx_observacao_nota'] (score=0.63)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "tx_observacao_nota"
+      ],
+      "score": 0.63,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.27): 'ne_ccor_ano_emissao' vs 'tx_observacao_nota'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "dt_emissao_nota"
+      ],
+      "score": 0.5147,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 23.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.5031,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "tx_situacao_nota"
+      ],
+      "score": 0.49,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 7.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "score": 0.4833,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Pattern mismatch: 'exercicio' vs 'orgao'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "tx_numero_nota"
+      ],
+      "score": 0.4773,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 12.0"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor_ano_emissao"
+      ],
+      "table_b_columns": [
+        "cd_gestao_favorecida_nota"
+      ],
+      "score": 0.4773,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Pattern mismatch: 'exercicio' vs 'orgao'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ne_ccor"
+      ],
+      "table_b_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "score": 0.4772,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.792 >= 0.5",
+        "Substring relation detected: rate=0.99 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.27): 'ne_ccor' vs 'cd_gestao_emitente_nota'",
+        "Format mismatch: 'None' vs 'orgao'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "restos_a_pagar_inscritos"
+      ],
+      "table_b_columns": [
+        "tx_observacao_nota"
+      ],
+      "score": 0.4772,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.792 >= 0.5",
+        "Substring relation detected: rate=0.99 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.14): 'restos_a_pagar_inscritos' vs 'tx_observacao_nota'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "empenhos_tesouro_ted_202605211520",
+    "columns_a": [
+      "ne_ccor_ano_emissao"
+    ],
+    "table_b": "notas_de_credito_202605211521",
+    "columns_b": [
+      "tx_observacao_nota"
+    ],
+    "confidence": 0.63,
+    "justification": "Content-promoted: content_score=0.800 >= 0.5 | Substring relation detected: rate=1.00 (possible Derived Key)"
+  }
+}

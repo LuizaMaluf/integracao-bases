@@ -1,0 +1,216 @@
+{
+  "summary": "Best candidate: ['id_plano_acao'] ↔ ['id_plano_acao'] (score=0.9932)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.9932,
+      "match_rate": 0.9772727272727273,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'id_plano_acao' ~ 'id_plano_acao'",
+        "Both columns belong to domain group 'acao'",
+        "High match rate: 97.7% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "tx_situacao_nota"
+      ],
+      "table_b_columns": [
+        "tx_situacao_programacao"
+      ],
+      "score": 0.7513,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.72)",
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_ug_favorecida_nota"
+      ],
+      "table_b_columns": [
+        "ug_favorecida_programacao"
+      ],
+      "score": 0.7307,
+      "match_rate": 0.9574468085106383,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.70)",
+        "High match rate: 95.7% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.6216,
+      "match_rate": 0.23863636363636365,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 23.9%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "tx_numero_programacao"
+      ],
+      "score": 0.616,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.760 >= 0.5",
+        "Substring relation detected: rate=0.95 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.14): 'cd_gestao_emitente_nota' vs 'tx_numero_programacao'",
+        "Format mismatch: 'orgao' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "tx_observacao_programacao"
+      ],
+      "score": 0.616,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.760 >= 0.5",
+        "Substring relation detected: rate=0.95 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.25): 'cd_gestao_emitente_nota' vs 'tx_observacao_programacao'",
+        "Format mismatch: 'orgao' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "id_programacao"
+      ],
+      "score": 0.5833,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.67)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_nota"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.5634,
+      "match_rate": 0.011235955056179775,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.60)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 1.1%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_favorecida_nota"
+      ],
+      "table_b_columns": [
+        "ug_favorecida_programacao"
+      ],
+      "score": 0.56,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.60)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "ug_emitente_programacao"
+      ],
+      "score": 0.5478,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.57)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "notas_de_credito_202605211521",
+    "columns_a": [
+      "id_plano_acao"
+    ],
+    "table_b": "pf_transfere_mir_202605211521",
+    "columns_b": [
+      "id_plano_acao"
+    ],
+    "confidence": 0.9932,
+    "justification": "High name similarity (1.00): 'id_plano_acao' ~ 'id_plano_acao' | Both columns belong to domain group 'acao' | High match rate: 97.7% of values in A found in B | Both match domain pattern 'exercicio'"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "summary": "Best candidate: ['id_plano_acao'] ↔ ['in_autoriza_subdescentralizacao_outro'] (score=0.6125)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "in_autoriza_subdescentralizacao_outro"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "in_autoriza_realizacao_despesas"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_nota"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.5489,
+      "match_rate": 0.0149812734082397,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.56)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 1.5%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 0.5352,
+      "match_rate": 0.03409090909090909,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Moderate name similarity (0.50)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 3.4%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "aa_ano_programa"
+      ],
+      "score": 0.525,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.50)",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "in_grupo_investimento_obra"
+      ],
+      "score": 0.5214,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "in_grupo_investimento_equipamento"
+      ],
+      "score": 0.5125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "dt_recebimento_plano_chamamento_fim"
+      ],
+      "score": 0.5104,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in dt_recebimento_plano_chamamento_fim: 100.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "dt_recebimento_plano_chamamento_inicio"
+      ],
+      "score": 0.501,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "High null rate in dt_recebimento_plano_chamamento_inicio: 100.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "notas_de_credito_202605211521",
+    "columns_a": [
+      "id_plano_acao"
+    ],
+    "table_b": "programas_ted_202605211522",
+    "columns_b": [
+      "in_autoriza_subdescentralizacao_outro"
+    ],
+    "confidence": 0.6125,
+    "justification": "Moderate name similarity (0.75) | Both columns belong to domain group 'acao'"
+  }
+}

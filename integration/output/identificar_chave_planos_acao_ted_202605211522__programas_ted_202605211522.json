@@ -1,0 +1,193 @@
+{
+  "summary": "Best candidate: ['id_programa'] ↔ ['id_programa'] (score=1.0)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "id_programa"
+      ],
+      "table_b_columns": [
+        "id_programa"
+      ],
+      "score": 1.0,
+      "match_rate": 1.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "High name similarity (1.00): 'id_programa' ~ 'id_programa'",
+        "Both columns belong to domain group 'programa'",
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "aa_ano_plano_acao"
+      ],
+      "table_b_columns": [
+        "aa_ano_programa"
+      ],
+      "score": 0.8688,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.62)",
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "aa_instrumento"
+      ],
+      "table_b_columns": [
+        "aa_ano_programa"
+      ],
+      "score": 0.7948,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B",
+        "Both match domain pattern 'exercicio'"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_descentralizada"
+      ],
+      "table_b_columns": [
+        "in_grupo_investimento_obra"
+      ],
+      "score": 0.6661,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_descentralizada"
+      ],
+      "table_b_columns": [
+        "in_grupo_investimento_servico"
+      ],
+      "score": 0.6581,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_direta"
+      ],
+      "table_b_columns": [
+        "in_beneficiario_especifico"
+      ],
+      "score": 0.654,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_direta"
+      ],
+      "table_b_columns": [
+        "in_grupo_investimento_obra"
+      ],
+      "score": 0.64,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_descentralizada"
+      ],
+      "table_b_columns": [
+        "in_grupo_investimento_equipamento"
+      ],
+      "score": 0.6379,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_particulares"
+      ],
+      "table_b_columns": [
+        "in_beneficiario_especifico"
+      ],
+      "score": 0.6375,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "in_forma_execucao_descentralizada"
+      ],
+      "table_b_columns": [
+        "in_beneficiario_especifico"
+      ],
+      "score": 0.6305,
+      "match_rate": 1.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High match rate: 100.0% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "planos_acao_ted_202605211522",
+    "columns_a": [
+      "id_programa"
+    ],
+    "table_b": "programas_ted_202605211522",
+    "columns_b": [
+      "id_programa"
+    ],
+    "confidence": 1.0,
+    "justification": "High name similarity (1.00): 'id_programa' ~ 'id_programa' | Both columns belong to domain group 'programa' | High match rate: 100.0% of values in A found in B | Both match domain pattern 'exercicio'"
+  }
+}

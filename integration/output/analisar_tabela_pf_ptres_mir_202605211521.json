@@ -1,0 +1,331 @@
+{
+  "table_name": "data/raw/mir-simple-db/pf_ptres_mir_202605211521.csv",
+  "stem": "pf_ptres_mir_202605211521",
+  "row_count": 1003,
+  "col_count": 18,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "programa_governo",
+      "dtype_original": "str",
+      "unique_count": 6,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.006,
+      "avg_length": 3.5,
+      "top_5_values": {
+        "5804": 390,
+        "32": 248,
+        "5802": 185,
+        "5034": 100,
+        "5803": 74
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "programa_governo_descricao",
+      "dtype_original": "str",
+      "unique_count": 6,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.006,
+      "avg_length": 54.1,
+      "top_5_values": {
+        "PROMOCAO DA IGUALDADE ETNICO-RACIAL, COMBATE E SUPERACAO DO": 390,
+        "PROGRAMA DE GESTAO E MANUTENCAO DO PODER EXECUTIVO": 248,
+        "POLITICAS PARA QUILOMBOLAS, COMUNIDADES TRADICIONAIS DEMATRI": 185,
+        "PROTECAO A VIDA, FORTALECIMENTO DA FAMILIA, PROMOCAO E DEFES": 100,
+        "JUVENTUDE NEGRA VIVA": 74
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "plano_orcamentario",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.001,
+      "avg_length": 5.0,
+      "top_5_values": {
+        "67101": 1003
+      },
+      "domain_group": "exercicio",
+      "pattern": "orgao"
+    },
+    {
+      "name": "plano_orcamentario_descricao_1",
+      "dtype_original": "str",
+      "unique_count": 4,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.004,
+      "avg_length": 2.0,
+      "top_5_values": {
+        "14": 990,
+        "28": 6,
+        "9": 6,
+        "4": 1
+      },
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "plano_orcamentario_descricao_2",
+      "dtype_original": "str",
+      "unique_count": 7,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.007,
+      "avg_length": 3.0,
+      "top_5_values": {
+        "422": 749,
+        "122": 179,
+        "331": 49,
+        "846": 12,
+        "272": 6
+      },
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "plano_orcamentario_descricao_3",
+      "dtype_original": "str",
+      "unique_count": 6,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.006,
+      "avg_length": 3.5,
+      "top_5_values": {
+        "5804": 390,
+        "32": 248,
+        "5802": 185,
+        "5034": 100,
+        "5803": 74
+      },
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "plano_orcamentario_descricao_4",
+      "dtype_original": "str",
+      "unique_count": 24,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0239,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "21FE": 185,
+        "21FC": 163,
+        "2000": 147,
+        "21HN": 102,
+        "21AR": 85
+      },
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "plano_orcamentario_descricao_5",
+      "dtype_original": "str",
+      "unique_count": 15,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.015,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "0000": 571,
+        "0001": 143,
+        "0002": 95,
+        "0003": 55,
+        "000F": 24
+      },
+      "domain_group": "exercicio",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "plano_orcamentario_descricao_6",
+      "dtype_original": "str",
+      "unique_count": 61,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0608,
+      "avg_length": 86.8,
+      "top_5_values": {
+        "MONITORAMENTO, APERFEICOAMENTO, ARTICULACAO E ESTRUTURACAO DE POLITICAS DE PROMOCAO DA IGUALDADE RACIAL NO AMBITO DO SINAPIR - DESPESAS DIVERSAS": 99,
+        "APOIO A IMPLEMENTACAO DE POLITICAS PARA QUILOMBOLAS, COMUNIDADES TRADICIONAIS DE MATRIZ AFRICANA, POVOS DE TERREIRO E CIGANOS - DESPESAS DIVERSAS": 86,
+        "GESTAO DE POLITICAS DE ACOES AFIRMATIVAS E DE COMBATE E SUPERACAO DO RACISMO - DESPESAS DIVERSAS": 75,
+        "ADMINISTRACAO DA UNIDADE - DESPESAS DIVERSAS": 66,
+        "FORTALECIMENTO DE POLITICAS EM PROL DA VIDA E DO BEM VIVER DA JUVENTUDE NEGRA - DESPESAS DIVERSAS": 59
+      },
+      "domain_group": "exercicio",
+      "pattern": null
+    },
+    {
+      "name": "acao_governo",
+      "dtype_original": "str",
+      "unique_count": 24,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0239,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "21FE": 185,
+        "21FC": 163,
+        "2000": 147,
+        "21HN": 102,
+        "21AR": 85
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "acao_governo_descricao",
+      "dtype_original": "str",
+      "unique_count": 24,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0239,
+      "avg_length": 51.6,
+      "top_5_values": {
+        "APOIO A IMPLEMENTACAO DE POLITICAS PARA QUILOMBOLAS, COMUNID": 185,
+        "MONITORAMENTO, APERFEICOAMENTO, ARTICULACAO E ESTRUTURACAO D": 163,
+        "ADMINISTRACAO DA UNIDADE": 147,
+        "GESTAO DE POLITICAS DE ACOES AFIRMATIVAS E DE COMBATE E SUPE": 102,
+        "PROMOCAO E DEFESA DE DIREITOS HUMANOS PARA TODOS": 85
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "ptres",
+      "dtype_original": "str",
+      "unique_count": 198,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1974,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "225755": 65,
+        "233518": 35,
+        "233522": 32,
+        "233526": 27,
+        "233531": 25
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "natureza_despesa",
+      "dtype_original": "str",
+      "unique_count": 71,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0708,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "339000": 158,
+        "335000": 109,
+        "335041": 72,
+        "339900": 67,
+        "339039": 66
+      },
+      "domain_group": "natureza_despesa",
+      "pattern": null
+    },
+    {
+      "name": "natureza_despesa_descricao",
+      "dtype_original": "str",
+      "unique_count": 45,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0449,
+      "avg_length": 30.1,
+      "top_5_values": {
+        "APLICACOES DIRETAS": 205,
+        "TRANSFERENCIA INSTITUICOES PRIVADAS SEM FINS LUCRATIVOS": 129,
+        "CONTRIBUICOES": 117,
+        "A DEFINIR": 84,
+        "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA": 66
+      },
+      "domain_group": "natureza_despesa",
+      "pattern": null
+    },
+    {
+      "name": "dotacao_inicial",
+      "dtype_original": "str",
+      "unique_count": 699,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.6969,
+      "avg_length": 9.2,
+      "top_5_values": {
+        "0.00": 106,
+        "400000.00": 19,
+        "600000.00": 11,
+        "300000.00": 11,
+        "1000000.00": 11
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "dotacao_suplementar",
+      "dtype_original": "str",
+      "unique_count": 65,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0648,
+      "avg_length": 4.4,
+      "top_5_values": {
+        "0.00": 936,
+        "2000000.00": 2,
+        "14958000.00": 2,
+        "16292090.00": 2,
+        "2200000.00": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "dotacao_atualizada",
+      "dtype_original": "str",
+      "unique_count": 448,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.4467,
+      "avg_length": 7.3,
+      "top_5_values": {
+        "0.00": 416,
+        "400000.00": 19,
+        "600000.00": 11,
+        "1000000.00": 11,
+        "300000.00": 9
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 8,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.008,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-08 20:39:44.219 -0300": 625,
+        "2026-04-08 20:39:44.220 -0300": 349,
+        "2026-04-14 12:01:58.580 -0300": 9,
+        "2026-04-21 11:10:19.511 -0300": 6,
+        "2026-04-17 15:40:52.762 -0300": 5
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": [
+    {
+      "name": "dotacao_inicial",
+      "dtype_original": "str",
+      "unique_count": 699,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.6969,
+      "avg_length": 9.2,
+      "top_5_values": {
+        "0.00": 106,
+        "400000.00": 19,
+        "600000.00": 11,
+        "300000.00": 11,
+        "1000000.00": 11
+      },
+      "domain_group": "acao",
+      "pattern": null
+    }
+  ]
+}

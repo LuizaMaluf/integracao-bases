@@ -1,0 +1,232 @@
+{
+  "summary": "Best candidate: ['ug_favorecido'] ↔ ['ug_favorecida_programacao'] (score=0.7261)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "ug_favorecido"
+      ],
+      "table_b_columns": [
+        "ug_favorecida_programacao"
+      ],
+      "score": 0.7261,
+      "match_rate": 0.9555555555555556,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.68)",
+        "High match rate: 95.6% of values in A found in B"
+      ],
+      "evidence_against": [],
+      "required_transformations": [],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "ug_emitente"
+      ],
+      "table_b_columns": [
+        "ug_favorecida_programacao"
+      ],
+      "score": 0.6931,
+      "match_rate": 0.8571,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.674 >= 0.5",
+        "Value overlap: 85.7% of A values found in B"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.28): 'ug_emitente' vs 'ug_favorecida_programacao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "doc_observacao"
+      ],
+      "table_b_columns": [
+        "tx_observacao_programacao"
+      ],
+      "score": 0.5236,
+      "match_rate": 0.42058823529411765,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.56)"
+      ],
+      "evidence_against": [
+        "Low match rate: 42.1%",
+        "Avg value length differs: 115.0 vs 111.6"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ug_favorecido"
+      ],
+      "table_b_columns": [
+        "ug_emitente_programacao"
+      ],
+      "score": 0.492,
+      "match_rate": 0.04,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.28): 'ug_favorecido' vs 'ug_emitente_programacao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "emissao_mes"
+      ],
+      "table_b_columns": [
+        "tp_pf_tipo_programacao"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.18): 'emissao_mes' vs 'tp_pf_tipo_programacao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "ug_emitente_descricao"
+      ],
+      "table_b_columns": [
+        "tp_pf_tipo_programacao"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.23): 'ug_emitente_descricao' vs 'tp_pf_tipo_programacao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf"
+      ],
+      "table_b_columns": [
+        "ug_emitente_programacao"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.08): 'pf' vs 'ug_emitente_programacao'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.48,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.800 >= 0.5",
+        "Substring relation detected: rate=1.00 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.12): 'pf_acao' vs 'dt_ingest'",
+        "Format mismatch: 'None' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "pf_acao"
+      ],
+      "table_b_columns": [
+        "id_plano_acao"
+      ],
+      "score": 0.4625,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "pf_tesouro_mir_202605211521",
+    "columns_a": [
+      "ug_favorecido"
+    ],
+    "table_b": "pf_transfere_mir_202605211521",
+    "columns_b": [
+      "ug_favorecida_programacao"
+    ],
+    "confidence": 0.7261,
+    "justification": "Moderate name similarity (0.68) | High match rate: 95.6% of values in A found in B"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "summary": "Best candidate: ['id_nota'] ↔ ['plano_orcamentario_descricao_1'] (score=0.6272)",
+  "candidate_keys": [
+    {
+      "table_a_columns": [
+        "id_nota"
+      ],
+      "table_b_columns": [
+        "plano_orcamentario_descricao_1"
+      ],
+      "score": 0.6272,
+      "match_rate": 0.0,
+      "cardinality": "high (near-unique)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.792 >= 0.5",
+        "Substring relation detected: rate=0.99 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.22): 'id_nota' vs 'plano_orcamentario_descricao_1'",
+        "Format mismatch: 'exercicio' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "accepted"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "plano_orcamentario_descricao_1"
+      ],
+      "score": 0.6244,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.784 >= 0.5",
+        "Substring relation detected: rate=0.98 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.26): 'cd_gestao_emitente_nota' vs 'plano_orcamentario_descricao_1'",
+        "Format mismatch: 'orgao' vs 'None'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "acao_governo"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "acao_governo_descricao"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 51.7"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "dotacao_inicial"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "medium",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 9.4"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "dotacao_suplementar"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "dotacao_atualizada"
+      ],
+      "score": 0.6125,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.75)",
+        "Both columns belong to domain group 'acao'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Avg value length differs: 4.0 vs 7.4"
+      ],
+      "required_transformations": [
+        "Check if padding (zfill) or trimming is needed"
+      ],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "id_plano_acao"
+      ],
+      "table_b_columns": [
+        "plano_orcamentario"
+      ],
+      "score": 0.5532,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Moderate name similarity (0.58)"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%",
+        "Pattern mismatch: 'exercicio' vs 'orgao'"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "dt_ingest"
+      ],
+      "table_b_columns": [
+        "dt_ingest"
+      ],
+      "score": 0.55,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "High name similarity (1.00): 'dt_ingest' ~ 'dt_ingest'"
+      ],
+      "evidence_against": [
+        "Low match rate: 0.0%"
+      ],
+      "required_transformations": [],
+      "decision": "candidate"
+    },
+    {
+      "table_a_columns": [
+        "cd_gestao_emitente_nota"
+      ],
+      "table_b_columns": [
+        "plano_orcamentario_descricao_5"
+      ],
+      "score": 0.5488,
+      "match_rate": 0.0,
+      "cardinality": "low (repetitive)",
+      "evidence_for": [
+        "Content-promoted: content_score=0.568 >= 0.5",
+        "Substring relation detected: rate=0.71 (possible Derived Key)"
+      ],
+      "evidence_against": [
+        "Low name similarity (0.26): 'cd_gestao_emitente_nota' vs 'plano_orcamentario_descricao_5'",
+        "Format mismatch: 'orgao' vs 'exercicio'"
+      ],
+      "required_transformations": [
+        "Investigate substring/concatenation transform to align keys"
+      ],
+      "decision": "candidate"
+    }
+  ],
+  "best_match": {
+    "table_a": "notas_de_credito_202605211521",
+    "columns_a": [
+      "id_nota"
+    ],
+    "table_b": "pf_ptres_mir_202605211521",
+    "columns_b": [
+      "plano_orcamentario_descricao_1"
+    ],
+    "confidence": 0.6272,
+    "justification": "Content-promoted: content_score=0.792 >= 0.5 | Substring relation detected: rate=0.99 (possible Derived Key)"
+  }
+}

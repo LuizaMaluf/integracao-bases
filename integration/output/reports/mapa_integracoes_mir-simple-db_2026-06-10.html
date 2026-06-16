@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mapa de Integrações — mir-simple-db</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; line-height: 1.6; color: #1a1a2e; background: #f4f6fb; }
+    .page { max-width: 1000px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%); color: #fff; border-radius: 12px; padding: 2.5rem 2rem; margin-bottom: 2rem; }
+    header h1 { font-size: 1.5rem; font-weight: 700; }
+    header .sub { opacity: .7; font-size: .9rem; margin-top: .3rem; }
+    .stats { display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap; }
+    .stat { background: rgba(255,255,255,.1); border-radius: 8px; padding: .6rem 1rem; }
+    .stat .val { font-size: 1.4rem; font-weight: 800; }
+    .stat .lbl { font-size: .7rem; opacity: .7; text-transform: uppercase; letter-spacing: .05em; }
+    section { background: #fff; border-radius: 12px; padding: 1.75rem 2rem; margin-bottom: 1.5rem; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+    section h2 { font-size: 1rem; font-weight: 700; color: #0f3460; margin-bottom: 1.25rem; padding-bottom: .5rem; border-bottom: 2px solid #eef2ff; }
+    .cards { display: flex; flex-direction: column; gap: 1rem; }
+    .card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 1.25rem; display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 1rem; }
+    .card:hover { border-color: #4f46e5; background: #fafbff; }
+    .card-title { font-weight: 700; font-size: .95rem; }
+    .card-key { font-family: monospace; font-size: .85rem; background: #eef2ff; color: #4338ca; padding: .2rem .6rem; border-radius: 5px; margin-top: .3rem; display: inline-block; }
+    .card-meta { font-size: .8rem; color: #6b7280; margin-top: .4rem; }
+    .conf-pill { border-radius: 99px; padding: .25rem .75rem; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+    .conf-high   { background: #dcfce7; color: #166534; }
+    .conf-medium { background: #fef9c3; color: #854d0e; }
+    .conf-low    { background: #fee2e2; color: #991b1b; }
+    .aff-bar-wrap { display: flex; align-items: center; gap: .5rem; margin-top: .5rem; }
+    .aff-bar { flex: 1; height: 5px; background: #e5e7eb; border-radius: 3px; overflow: hidden; }
+    .aff-fill { height: 100%; border-radius: 3px; background: #4f46e5; }
+    .aff-num { font-size: .75rem; color: #6b7280; min-width: 32px; text-align: right; }
+    .report-link { display: inline-block; margin-top: .75rem; font-size: .82rem; color: #4f46e5; text-decoration: none; }
+    .report-link:hover { text-decoration: underline; }
+    .summary-badges { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+    .sbadge { border-radius: 8px; padding: .4rem .9rem; font-size: .85rem; font-weight: 700; }
+    footer { text-align: center; color: #9ca3af; font-size: .8rem; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Mapa de Integrações</h1>
+    <div class="sub">mir-simple-db · 2026-06-10</div>
+    <div class="stats">
+      <div class="stat"><div class="val">8</div><div class="lbl">tabelas</div></div>
+      <div class="stat"><div class="val">28</div><div class="lbl">pares avaliados</div></div>
+      <div class="stat"><div class="val">28</div><div class="lbl">pares integrados</div></div>
+      <div class="stat"><div class="val">11</div><div class="lbl">alta confiança (≥75%)</div></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Sumário por Confiança</h2>
+    <div class="summary-badges">
+      <span class="sbadge" style="background:#dcfce7;color:#166534">Alta (≥75%): 11 pares</span>
+      <span class="sbadge" style="background:#fef9c3;color:#854d0e">Média (55–74%): 17 pares</span>
+      <span class="sbadge" style="background:#fee2e2;color:#991b1b">Baixa (&lt;55%): 0 pares</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Integrações identificadas (28 pares, ordenados por confiança)</h2>
+    <div class="cards">
+      
+      <div class="card">
+        <div>
+          <div class="card-title">nc_tesouro_mir_202605211521 × pf_ptres_mir_202605211521</div>
+          <div class="card-key">programa_governo ↔ programa_governo</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_nc_tesouro_mir_202605211521__pf_ptres_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">100%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">notas_de_credito_202605211521 × planos_acao_ted_202605211522</div>
+          <div class="card-key">id_plano_acao ↔ id_plano_acao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_notas_de_credito_202605211521__planos_acao_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">100%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_transfere_mir_202605211521 × planos_acao_ted_202605211522</div>
+          <div class="card-key">id_plano_acao ↔ id_plano_acao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_transfere_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">100%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">planos_acao_ted_202605211522 × programas_ted_202605211522</div>
+          <div class="card-key">id_programa ↔ id_programa</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_planos_acao_ted_202605211522__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">100%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">notas_de_credito_202605211521 × pf_transfere_mir_202605211521</div>
+          <div class="card-key">id_plano_acao ↔ id_plano_acao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_notas_de_credito_202605211521__pf_transfere_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">99%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × planos_acao_ted_202605211522</div>
+          <div class="card-key">ne_ccor_ano_emissao ↔ aa_instrumento</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__planos_acao_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">89%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">nc_tesouro_mir_202605211521 × pf_tesouro_mir_202605211521</div>
+          <div class="card-key">emissao_mes ↔ emissao_mes</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_nc_tesouro_mir_202605211521__pf_tesouro_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">85%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">nc_tesouro_mir_202605211521 × programas_ted_202605211522</div>
+          <div class="card-key">emissao_ano ↔ aa_ano_programa</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_nc_tesouro_mir_202605211521__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">78%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">nc_tesouro_mir_202605211521 × planos_acao_ted_202605211522</div>
+          <div class="card-key">emissao_ano ↔ aa_ano_plano_acao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_nc_tesouro_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">77%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × pf_ptres_mir_202605211521</div>
+          <div class="card-key">natureza_despesa_descricao ↔ natureza_despesa_descricao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__pf_ptres_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">76%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">notas_de_credito_202605211521 × pf_tesouro_mir_202605211521</div>
+          <div class="card-key">cd_ug_emitente_nota ↔ ug_emitente</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_notas_de_credito_202605211521__pf_tesouro_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-high">75%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_tesouro_mir_202605211521 × pf_transfere_mir_202605211521</div>
+          <div class="card-key">ug_favorecido ↔ ug_favorecida_programacao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_tesouro_mir_202605211521__pf_transfere_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">72%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × nc_tesouro_mir_202605211521</div>
+          <div class="card-key">programa_governo ↔ programa_governo</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__nc_tesouro_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">71%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">nc_tesouro_mir_202605211521 × notas_de_credito_202605211521</div>
+          <div class="card-key">favorecido_doc ↔ cd_ug_favorecida_nota</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_nc_tesouro_mir_202605211521__notas_de_credito_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">67%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × pf_tesouro_mir_202605211521</div>
+          <div class="card-key">emissao_mes ↔ emissao_mes</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__pf_tesouro_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">66%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">nc_tesouro_mir_202605211521 × pf_transfere_mir_202605211521</div>
+          <div class="card-key">favorecido_doc ↔ ug_favorecida_programacao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_nc_tesouro_mir_202605211521__pf_transfere_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">66%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_transfere_mir_202605211521 × programas_ted_202605211522</div>
+          <div class="card-key">id_programacao ↔ id_programa</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_transfere_mir_202605211521__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">65%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_tesouro_mir_202605211521 × planos_acao_ted_202605211522</div>
+          <div class="card-key">pf_inscricao ↔ sq_instrumento</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_tesouro_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">65%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × notas_de_credito_202605211521</div>
+          <div class="card-key">ne_ccor_ano_emissao ↔ tx_observacao_nota</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__notas_de_credito_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">63%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × programas_ted_202605211522</div>
+          <div class="card-key">ne_ccor_ano_emissao ↔ tx_objetivo_programa</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">63%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">notas_de_credito_202605211521 × pf_ptres_mir_202605211521</div>
+          <div class="card-key">id_nota ↔ plano_orcamentario_descricao_1</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_notas_de_credito_202605211521__pf_ptres_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">62%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">empenhos_tesouro_ted_202605211520 × pf_transfere_mir_202605211521</div>
+          <div class="card-key">ne_ccor_ano_emissao ↔ tx_minuta_programacao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_empenhos_tesouro_ted_202605211520__pf_transfere_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">62%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">notas_de_credito_202605211521 × programas_ted_202605211522</div>
+          <div class="card-key">id_plano_acao ↔ in_autoriza_subdescentralizacao_outro</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_notas_de_credito_202605211521__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">61%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_ptres_mir_202605211521 × pf_transfere_mir_202605211521</div>
+          <div class="card-key">programa_governo ↔ id_programacao</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_ptres_mir_202605211521__pf_transfere_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">61%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_ptres_mir_202605211521 × planos_acao_ted_202605211522</div>
+          <div class="card-key">programa_governo ↔ id_programa</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_ptres_mir_202605211521__planos_acao_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">61%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_ptres_mir_202605211521 × programas_ted_202605211522</div>
+          <div class="card-key">programa_governo ↔ id_programa</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_ptres_mir_202605211521__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">61%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_ptres_mir_202605211521 × pf_tesouro_mir_202605211521</div>
+          <div class="card-key">plano_orcamentario_descricao_5 ↔ pf</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_ptres_mir_202605211521__pf_tesouro_mir_202605211521_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">60%</span>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <div class="card-title">pf_tesouro_mir_202605211521 × programas_ted_202605211522</div>
+          <div class="card-key">dt_ingest ↔ dt_ingest</div>
+          <div class="card-meta">Afinidade semântica: 1.00</div>
+          <div class="aff-bar-wrap">
+            <div class="aff-bar"><div class="aff-fill" style="width:100%"></div></div>
+            <span class="aff-num">1.00</span>
+          </div>
+          <a class="report-link" href="reports/relatorio_pf_tesouro_mir_202605211521__programas_ted_202605211522_2026-06-10.html">Ver relatório completo →</a>
+        </div>
+        <div>
+          <span class="conf-pill conf-medium">55%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>Gerado pelo Sistema de Integração Semântica · 2026-06-10 · modo heurístico (use_llm=False)</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,566 @@
+{
+  "table_name": "data/raw/mir-simple-db/nc_tesouro_mir_202605211521.csv",
+  "stem": "nc_tesouro_mir_202605211521",
+  "row_count": 217,
+  "col_count": 35,
+  "sep": ",",
+  "encoding": "utf-8",
+  "date": "2026-06-10",
+  "columns": [
+    {
+      "name": "programa_governo",
+      "dtype_original": "str",
+      "unique_count": 3,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.0492,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "5034": 43,
+        "5804": 17,
+        "5803": 1
+      },
+      "domain_group": "programa",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "programa_governo_descricao",
+      "dtype_original": "str",
+      "unique_count": 3,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.0492,
+      "avg_length": 59.1,
+      "top_5_values": {
+        "PROTECAO A VIDA, FORTALECIMENTO DA FAMILIA, PROMOCAO E DEFES": 43,
+        "PROMOCAO DA IGUALDADE ETNICO-RACIAL, COMBATE E SUPERACAO DO": 17,
+        "JUVENTUDE NEGRA VIVA": 1
+      },
+      "domain_group": "programa",
+      "pattern": null
+    },
+    {
+      "name": "acao_governo",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.082,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "21AR": 42,
+        "21FC": 14,
+        "21FB": 3,
+        "21AU": 1,
+        "21FF": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "acao_governo_descricao",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.082,
+      "avg_length": 50.9,
+      "top_5_values": {
+        "PROMOCAO E DEFESA DE DIREITOS HUMANOS PARA TODOS": 42,
+        "MONITORAMENTO, APERFEICOAMENTO, ARTICULACAO E ESTRUTURACAO D": 14,
+        "FOMENTO DAS POLITICAS DE ACOES AFIRMATIVAS": 3,
+        "OPERACIONALIZACAO E APERFEICOAMENTO DO SISTEMA INTEGRADO NAC": 1,
+        "FORTALECIMENTO DE POLITICAS EM PROL DA VIDA E DO BEM VIVER D": 1
+      },
+      "domain_group": "acao",
+      "pattern": null
+    },
+    {
+      "name": "nc",
+      "dtype_original": "str",
+      "unique_count": 103,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.4747,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "238012000012026NC000066": 8,
+        "810008000012026NC000010": 8,
+        "238012000012026NC000056": 6,
+        "238012000012026NC000076": 6,
+        "810008000012026NC000008": 6
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_transferencia",
+      "dtype_original": "str",
+      "unique_count": 44,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.2028,
+      "avg_length": 4.4,
+      "top_5_values": {
+        "-8": 86,
+        "945512": 11,
+        "946708": 8,
+        "977688": 8,
+        "978843": 8
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_fonte_recursos",
+      "dtype_original": "str",
+      "unique_count": 11,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0507,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "1000A003OL": 55,
+        "1444000000": 34,
+        "1000000000": 34,
+        "1000A003OM": 25,
+        "1000A0034X": 24
+      },
+      "domain_group": "fonte_recurso",
+      "pattern": null
+    },
+    {
+      "name": "nc_fonte_recursos_descricao",
+      "dtype_original": "str",
+      "unique_count": 11,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0507,
+      "avg_length": 24.5,
+      "top_5_values": {
+        "DETALHAMENTO MIR SQPT": 55,
+        "DEM.APL.REC.TIT.TN,EX.RF.DIV.PUB.": 34,
+        "RECURSOS LIVRES DA UNIAO": 34,
+        "DETALHAMENTO MIR - SEPAR": 25,
+        "DESPESAS DISCRICIONARIAS GERAIS": 24
+      },
+      "domain_group": "fonte_recurso",
+      "pattern": null
+    },
+    {
+      "name": "ptres",
+      "dtype_original": "str",
+      "unique_count": 21,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0968,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "233518": 45,
+        "233531": 30,
+        "250253": 28,
+        "233522": 20,
+        "225753": 17
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "nc_evento_descricao",
+      "dtype_original": "str",
+      "unique_count": 5,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.023,
+      "avg_length": 30.1,
+      "top_5_values": {
+        "DESCENTRALIZACAO DE CREDITO": 118,
+        "DESC.DE CRED-UO EMITENTE-S/REF": 43,
+        "DEVOLUCAO DE DESCENTRALIZACAO DE CREDITO": 28,
+        "DEV.CRED-UO EMITENTE-S/REFLEXO": 18,
+        "ANULACAO DE DESCENTRALIZACAO DE CREDITO": 10
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_ug_responsavel",
+      "dtype_original": "str",
+      "unique_count": 6,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0276,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "810008": 138,
+        "238012": 68,
+        "254420": 6,
+        "158153": 2,
+        "158154": 2
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_ug_responsavel_descricao",
+      "dtype_original": "str",
+      "unique_count": 6,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0276,
+      "avg_length": 29.4,
+      "top_5_values": {
+        "MIR - IGUALDADE RACIAL": 138,
+        "SETORIAL FINANCEIRA MINIST.DA IGUADADE RACIAL": 68,
+        "FUNDACAO OSWALDO CRUZ": 6,
+        "INST.FED.DE EDUC.,CIENC.E TEC.DE GOIAS": 2,
+        "INSTITUTO FEDERAL DE SAO PAULO": 2
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_natureza_despesa",
+      "dtype_original": "str",
+      "unique_count": 15,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0691,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "339039": 125,
+        "339018": 33,
+        "339014": 9,
+        "339020": 9,
+        "335041": 9
+      },
+      "domain_group": "natureza_despesa",
+      "pattern": null
+    },
+    {
+      "name": "nc_natureza_despesa_descricao",
+      "dtype_original": "str",
+      "unique_count": 14,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0645,
+      "avg_length": 39.4,
+      "top_5_values": {
+        "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA": 125,
+        "AUXILIO FINANCEIRO A ESTUDANTES": 33,
+        "CONTRIBUICOES": 10,
+        "DIARIAS - PESSOAL CIVIL": 9,
+        "AUXILIO FINANCEIRO A PESQUISADORES": 9
+      },
+      "domain_group": "natureza_despesa",
+      "pattern": null
+    },
+    {
+      "name": "nc_plano_interno",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0046,
+      "avg_length": 2.0,
+      "top_5_values": {
+        "-8": 217
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_plano_interno_descricao1",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0046,
+      "avg_length": 14.0,
+      "top_5_values": {
+        "SEM INFORMACAO": 217
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "favorecido_doc",
+      "dtype_original": "str",
+      "unique_count": 27,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1244,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "810008": 96,
+        "113601": 18,
+        "238012": 18,
+        "154040": 14,
+        "254420": 14
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "favorecido_doc_descricao",
+      "dtype_original": "str",
+      "unique_count": 27,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.1244,
+      "avg_length": 30.6,
+      "top_5_values": {
+        "MIR - IGUALDADE RACIAL": 96,
+        "INSTITUTO DE PESQUISA ECONOMICA APLICADA": 18,
+        "SETORIAL FINANCEIRA MINIST.DA IGUADADE RACIAL": 18,
+        "FUNDACAO UNIVERSIDADE DE BRASILIA - UNB": 14,
+        "FUNDACAO OSWALDO CRUZ": 14
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "favorecido_municipio",
+      "dtype_original": "str",
+      "unique_count": 9,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.1475,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "9701": 44,
+        "6001": 5,
+        "921": 3,
+        "3495": 2,
+        "9433": 2
+      },
+      "domain_group": "municipio",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "favorecido_municipio_descricao",
+      "dtype_original": "str",
+      "unique_count": 9,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.1475,
+      "avg_length": 8.8,
+      "top_5_values": {
+        "BRASILIA": 44,
+        "RIO DE JANEIRO": 5,
+        "SAO LUIS": 3,
+        "CRUZ DAS ALMAS": 2,
+        "JATAI": 2
+      },
+      "domain_group": "municipio",
+      "pattern": null
+    },
+    {
+      "name": "valor_celula",
+      "dtype_original": "str",
+      "unique_count": 75,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.3456,
+      "avg_length": 8.9,
+      "top_5_values": {
+        "500000.00": 12,
+        "1516805.00": 12,
+        "490076.60": 12,
+        "889600.00": 10,
+        "2520000.00": 8
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "movimento_liquido_moeda_origem",
+      "dtype_original": "str",
+      "unique_count": 60,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.2765,
+      "avg_length": 9.5,
+      "top_5_values": {
+        "532400.00": 16,
+        "327600.00": 12,
+        "1909742.01": 12,
+        "1516805.00": 10,
+        "889600.00": 10
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "dt_ingest",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.0,
+      "uniqueness_rate": 0.0092,
+      "avg_length": 29.0,
+      "top_5_values": {
+        "2026-04-21 11:10:20.161 -0300": 156,
+        "2026-04-10 16:58:33.655 -0300": 61
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "descricao",
+      "dtype_original": "str",
+      "unique_count": 53,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.3397,
+      "avg_length": 121.1,
+      "top_5_values": {
+        "DESCENTRALIZACAO ORCAMENTARIA VISANDO ATENDER TERMO DE EXECUCAO DESCENTRALIZADA N º 01/2023.  PROCESSO Nº  21290.201747/2023-30.": 12,
+        "DESCENTRALIZACAO ORCAMENTARIA VISANDO ATENDER TERMO DE EXECUCAO DESCENTRALIZADA N º 13/2025. PROCESSO 21290.001171/2025-74.": 12,
+        "DESCENTRALIZACAO ORCAMENTARIA VISANDO ATENDER TERMO DE EXECUCAO DESCENTRALIZADA N º 04/2025, CONFORME DOC.SEI 57215809 - PROCESSO 21290.001303/2025-68.": 8,
+        "DESCENTRALIZACAO ORCAMENTARIA VISANDO ATENDER TERMO DE EXECUCAO DESCENTRALIZADA N º 04/2025.  PROCESSO Nº  21290.001303/2025-68.": 8,
+        "DESCENTRALIZACAO ORCAMENTARIA VISANDO ATENDER TERMO DE EXECUCAO DESCENTRALIZADA N º 08/2025.  PROCESSO Nº  21290.001443/2025-36.": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "nc_plano_interno_descricao2",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.0164,
+      "avg_length": 13.0,
+      "top_5_values": {
+        "NAO SE APLICA": 61
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_evento",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.7189,
+      "uniqueness_rate": 0.0328,
+      "avg_length": 6.0,
+      "top_5_values": {
+        "300300": 43,
+        "300301": 18
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "nc_item_detalhamento",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.0128,
+      "avg_length": 3.0,
+      "top_5_values": {
+        "NAO": 136,
+        "SIM": 20
+      },
+      "domain_group": "nota_credito",
+      "pattern": null
+    },
+    {
+      "name": "emissao_dia",
+      "dtype_original": "str",
+      "unique_count": 22,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.141,
+      "avg_length": 10.0,
+      "top_5_values": {
+        "2026-01-26": 46,
+        "2026-01-27": 38,
+        "2026-02-13": 10,
+        "2026-04-02": 8,
+        "2026-01-22": 6
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "emissao_mes",
+      "dtype_original": "str",
+      "unique_count": 4,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.0256,
+      "avg_length": 8.0,
+      "top_5_values": {
+        "JAN/2026": 94,
+        "FEV/2026": 28,
+        "ABR/2026": 22,
+        "MAR/2026": 12
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "emissao_ano",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.0064,
+      "avg_length": 4.0,
+      "top_5_values": {
+        "2026": 156
+      },
+      "domain_group": "exercicio",
+      "pattern": "exercicio"
+    },
+    {
+      "name": "ro",
+      "dtype_original": "str",
+      "unique_count": 60,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.3846,
+      "avg_length": 23.0,
+      "top_5_values": {
+        "238012000012026RO000066": 8,
+        "810008000012026RO000010": 8,
+        "238012000012026RO000056": 6,
+        "238012000012026RO000076": 6,
+        "810008000012026RO000008": 6
+      },
+      "domain_group": "empenho",
+      "pattern": null
+    },
+    {
+      "name": "dc",
+      "dtype_original": "str",
+      "unique_count": 2,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.0128,
+      "avg_length": 6.5,
+      "top_5_values": {
+        "ORIGEM": 78,
+        "DESTINO": 78
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "total_lista",
+      "dtype_original": "str",
+      "unique_count": 23,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.1474,
+      "avg_length": 9.2,
+      "top_5_values": {
+        "532400.00": 16,
+        "327600.00": 12,
+        "1909742.01": 12,
+        "1516805.00": 10,
+        "889600.00": 10
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "esfera_orcamentaria_codigo",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.0064,
+      "avg_length": 1.0,
+      "top_5_values": {
+        "1": 156
+      },
+      "domain_group": null,
+      "pattern": null
+    },
+    {
+      "name": "esfera_orcamentaria_nome",
+      "dtype_original": "str",
+      "unique_count": 1,
+      "null_rate": 0.2811,
+      "uniqueness_rate": 0.0064,
+      "avg_length": 16.0,
+      "top_5_values": {
+        "ORCAMENTO FISCAL": 156
+      },
+      "domain_group": null,
+      "pattern": null
+    }
+  ],
+  "primary_key_candidates": []
+}
